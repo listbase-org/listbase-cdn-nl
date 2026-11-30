@@ -1,12 +1,12 @@
 {
   "lang": "nl",
-  "generated": "2026-11-27T02:28:55.681Z",
-  "total_datasets": 593,
-  "total_records": 986190,
+  "generated": "2026-11-30T02:19:58.618Z",
+  "total_datasets": 594,
+  "total_records": 986214,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "culture",
@@ -102,6 +102,34 @@
     }
   ],
   "datasets": [
+    {
+      "id": "nl-aanvoer-vis-schaal-en-schelpdieren-per-soort",
+      "name": "Aanvoer van vis, schaal- en schelpdieren per soort (2020–2025)",
+      "category": "agriculture",
+      "record_count": 24,
+      "columns": [
+        "species",
+        "y2020",
+        "y2021",
+        "y2022",
+        "y2023",
+        "y2024",
+        "y2025"
+      ],
+      "source": "https://opendata.cbs.nl/statline/#/CBS/nl/dataset/83622NED/table",
+      "updated": "2026-11",
+      "size": 6377,
+      "files": {
+        "csv": {
+          "name": "nl-aanvoer-vis-schaal-en-schelpdieren-per-soort_NL.csv",
+          "size": 1498
+        },
+        "xlsx": {
+          "name": "nl-aanvoer-vis-schaal-en-schelpdieren-per-soort_NL.xlsx",
+          "size": 7962
+        }
+      }
+    },
     {
       "id": "nl-aardappelmeelfabrieken",
       "name": "Nederlandse aardappelmeelfabrieken",
