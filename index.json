@@ -1,8 +1,8 @@
 {
   "lang": "nl",
-  "generated": "2026-12-01T02:14:56.348Z",
-  "total_datasets": 597,
-  "total_records": 986315,
+  "generated": "2026-12-01T02:15:04.404Z",
+  "total_datasets": 598,
+  "total_records": 986328,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "language",
@@ -7332,6 +7332,42 @@
         "xlsx": {
           "name": "nl-rampen-in-nederland_NL.xlsx",
           "size": 42558
+        }
+      }
+    },
+    {
+      "id": "nl-rijksmonumenten-per-provincie-en-soort-2025",
+      "name": "Rijksmonumenten per provincie en soort (2025)",
+      "category": "history",
+      "record_count": 13,
+      "columns": [
+        "provincie",
+        "rijksmonumenten_totaal",
+        "archeologie",
+        "bestuurs_rechts_en_overheidsgebouwen",
+        "boerderijen_molens_en_bedrijven",
+        "cultuur_gezondheid_en_wetenschap",
+        "handels_opslag_en_transportgebouwen",
+        "kastelen_landhuizen_en_parken",
+        "religieuze_gebouwen",
+        "sport_recreatie_vereniging_en_horeca",
+        "uitvaartcentra_en_begraafplaatsen",
+        "verdedigingswerken_en_militaire_gebouwen",
+        "voorwerpen_op_pleinen_en_dergelijke",
+        "weg_en_waterbouwkundige_werken",
+        "woningen_en_woningbouwcomplexen"
+      ],
+      "source": "https://opendata.cbs.nl/statline/#/CBS/nl/dataset/86437NED/table",
+      "updated": "2026-12",
+      "size": 12172,
+      "files": {
+        "csv": {
+          "name": "nl-rijksmonumenten-per-provincie-en-soort-2025_NL.csv",
+          "size": 1688
+        },
+        "xlsx": {
+          "name": "nl-rijksmonumenten-per-provincie-en-soort-2025_NL.xlsx",
+          "size": 8243
         }
       }
     },
