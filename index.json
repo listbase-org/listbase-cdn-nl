@@ -1,8 +1,8 @@
 {
   "lang": "nl",
-  "generated": "2026-12-01T02:14:47.891Z",
-  "total_datasets": 596,
-  "total_records": 986303,
+  "generated": "2026-12-01T02:14:56.348Z",
+  "total_datasets": 597,
+  "total_records": 986315,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "history",
@@ -6935,6 +6935,38 @@
         "xlsx": {
           "name": "nl-klinieken_NL.xlsx",
           "size": 24505
+        }
+      }
+    },
+    {
+      "id": "nl-leefstijl-roken-alcohol-overgewicht-per-jaar",
+      "name": "Leefstijl in Nederland: roken, alcohol, overgewicht en bewegen per jaar",
+      "category": "health",
+      "record_count": 12,
+      "columns": [
+        "jaar",
+        "rokers_pct",
+        "dagelijkse_rokers_pct",
+        "e_sigaret_pct",
+        "drinkers_pct",
+        "zware_drinkers_pct",
+        "voldoet_alcoholrichtlijn_pct",
+        "overgewicht_18plus_pct",
+        "ernstig_overgewicht_18plus_pct",
+        "voldoet_beweegrichtlijn_pct",
+        "wekelijkse_sporters_pct"
+      ],
+      "source": "https://opendata.cbs.nl/statline/#/CBS/nl/dataset/85457NED/table",
+      "updated": "2026-12",
+      "size": 7879,
+      "files": {
+        "csv": {
+          "name": "nl-leefstijl-roken-alcohol-overgewicht-per-jaar_NL.csv",
+          "size": 1086
+        },
+        "xlsx": {
+          "name": "nl-leefstijl-roken-alcohol-overgewicht-per-jaar_NL.xlsx",
+          "size": 7618
         }
       }
     },
