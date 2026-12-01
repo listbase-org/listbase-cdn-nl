@@ -1,8 +1,8 @@
 {
   "lang": "nl",
-  "generated": "2026-11-30T02:20:07.412Z",
-  "total_datasets": 595,
-  "total_records": 986236,
+  "generated": "2026-12-01T02:14:47.891Z",
+  "total_datasets": 596,
+  "total_records": 986303,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "education",
@@ -1345,6 +1345,29 @@
         "xlsx": {
           "name": "nl-aex-jaarkoersen_NL.xlsx",
           "size": 8230
+        }
+      }
+    },
+    {
+      "id": "nl-huurverhoging-woningen-per-jaar",
+      "name": "Gemiddelde huurverhoging van woningen per jaar (1960–2026)",
+      "category": "economy",
+      "record_count": 67,
+      "columns": [
+        "jaar",
+        "huurverhoging_pct"
+      ],
+      "source": "https://opendata.cbs.nl/statline/#/CBS/nl/dataset/70675ned/table",
+      "updated": "2026-12",
+      "size": 5878,
+      "files": {
+        "csv": {
+          "name": "nl-huurverhoging-woningen-per-jaar_NL.csv",
+          "size": 882
+        },
+        "xlsx": {
+          "name": "nl-huurverhoging-woningen-per-jaar_NL.xlsx",
+          "size": 7547
         }
       }
     },
