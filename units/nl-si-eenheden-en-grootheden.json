@@ -1,0 +1,628 @@
+{
+  "id": "nl-si-eenheden-en-grootheden",
+  "name": "SI-eenheden en natuurkundige grootheden",
+  "title": "SI-eenheden en natuurkundige grootheden",
+  "description": "Natuurkundige grootheden met hun SI-eenheid (Nederlandse benaming), symbool, uitdrukking in SI-eenheden en SI-grondeenheden en dimensie, zowel eenheden met een speciale naam als afgeleide eenheden. Bron: Nederlandstalige Wikipedia.",
+  "category": "units",
+  "source": "https://nl.wikipedia.org/wiki/Natuurkundige_grootheden_en_eenheden",
+  "source_url": "https://nl.wikipedia.org/wiki/Natuurkundige_grootheden_en_eenheden",
+  "updated": "2026-12",
+  "record_count": 63,
+  "columns": [
+    {
+      "key": "grootheid",
+      "label": "Grootheid",
+      "type": "string"
+    },
+    {
+      "key": "eenheid",
+      "label": "Eenheid",
+      "type": "string"
+    },
+    {
+      "key": "symbool",
+      "label": "Symbool",
+      "type": "string"
+    },
+    {
+      "key": "uitdrukking_si",
+      "label": "Uitdrukking Si",
+      "type": "string"
+    },
+    {
+      "key": "in_si_grondeenheden",
+      "label": "In Si Grondeenheden",
+      "type": "string"
+    },
+    {
+      "key": "dimensie",
+      "label": "Dimensie",
+      "type": "string"
+    },
+    {
+      "key": "soort",
+      "label": "Soort",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "grootheid": "hoeveelheid stof",
+      "eenheid": "mol",
+      "symbool": "mol",
+      "uitdrukking_si": "mol",
+      "in_si_grondeenheden": "mol",
+      "dimensie": "",
+      "soort": "speciale naam en symbool"
+    },
+    {
+      "grootheid": "hoek",
+      "eenheid": "radiaal",
+      "symbool": "rad",
+      "uitdrukking_si": "1",
+      "in_si_grondeenheden": "m·m⁻¹",
+      "dimensie": "",
+      "soort": "speciale naam en symbool"
+    },
+    {
+      "grootheid": "ruimtehoek",
+      "eenheid": "steradiaal",
+      "symbool": "sr",
+      "uitdrukking_si": "1",
+      "in_si_grondeenheden": "m²·m⁻²",
+      "dimensie": "",
+      "soort": "speciale naam en symbool"
+    },
+    {
+      "grootheid": "lengte",
+      "eenheid": "meter",
+      "symbool": "m",
+      "uitdrukking_si": "m",
+      "in_si_grondeenheden": "m",
+      "dimensie": "l",
+      "soort": "speciale naam en symbool"
+    },
+    {
+      "grootheid": "massa",
+      "eenheid": "kilogram",
+      "symbool": "kg",
+      "uitdrukking_si": "kg",
+      "in_si_grondeenheden": "kg",
+      "dimensie": "m",
+      "soort": "speciale naam en symbool"
+    },
+    {
+      "grootheid": "elektrische lading",
+      "eenheid": "coulomb",
+      "symbool": "C",
+      "uitdrukking_si": "A·s",
+      "in_si_grondeenheden": "A·s",
+      "dimensie": "Q",
+      "soort": "speciale naam en symbool"
+    },
+    {
+      "grootheid": "tijd",
+      "eenheid": "seconde",
+      "symbool": "s",
+      "uitdrukking_si": "s",
+      "in_si_grondeenheden": "s",
+      "dimensie": "t",
+      "soort": "speciale naam en symbool"
+    },
+    {
+      "grootheid": "frequentie",
+      "eenheid": "hertz",
+      "symbool": "Hz",
+      "uitdrukking_si": "s⁻¹",
+      "in_si_grondeenheden": "s⁻¹",
+      "dimensie": "t⁻¹",
+      "soort": "speciale naam en symbool"
+    },
+    {
+      "grootheid": "radioactiviteit",
+      "eenheid": "becquerel",
+      "symbool": "Bq",
+      "uitdrukking_si": "s⁻¹",
+      "in_si_grondeenheden": "s⁻¹",
+      "dimensie": "t⁻¹",
+      "soort": "speciale naam en symbool"
+    },
+    {
+      "grootheid": "katalytische activiteit",
+      "eenheid": "katal",
+      "symbool": "kat",
+      "uitdrukking_si": "mol·s⁻¹",
+      "in_si_grondeenheden": "mol·s⁻¹",
+      "dimensie": "t⁻¹",
+      "soort": "speciale naam en symbool"
+    },
+    {
+      "grootheid": "temperatuur",
+      "eenheid": "kelvin",
+      "symbool": "K",
+      "uitdrukking_si": "K",
+      "in_si_grondeenheden": "K",
+      "dimensie": "T of Θ",
+      "soort": "speciale naam en symbool"
+    },
+    {
+      "grootheid": "geabsorbeerde radioactieve dosis",
+      "eenheid": "gray",
+      "symbool": "Gy",
+      "uitdrukking_si": "J·kg⁻¹",
+      "in_si_grondeenheden": "m²·s⁻²",
+      "dimensie": "l²t⁻²",
+      "soort": "speciale naam en symbool"
+    },
+    {
+      "grootheid": "radioactieve-dosisequivalent",
+      "eenheid": "sievert",
+      "symbool": "Sv",
+      "uitdrukking_si": "J·kg⁻¹",
+      "in_si_grondeenheden": "m²·s⁻²",
+      "dimensie": "l²t⁻²",
+      "soort": "speciale naam en symbool"
+    },
+    {
+      "grootheid": "verlichtingssterkte",
+      "eenheid": "lux",
+      "symbool": "lx",
+      "uitdrukking_si": "cd·sr·m⁻²",
+      "in_si_grondeenheden": "cd·sr·m⁻²",
+      "dimensie": "mt⁻³",
+      "soort": "speciale naam en symbool"
+    },
+    {
+      "grootheid": "elektrische stroom",
+      "eenheid": "ampère",
+      "symbool": "A",
+      "uitdrukking_si": "A",
+      "in_si_grondeenheden": "A",
+      "dimensie": "Qt⁻¹",
+      "soort": "speciale naam en symbool"
+    },
+    {
+      "grootheid": "zelfinductie, wederzijdse inductie",
+      "eenheid": "henry",
+      "symbool": "H",
+      "uitdrukking_si": "V·A⁻¹·s",
+      "in_si_grondeenheden": "m²·kg·s⁻²·A⁻²",
+      "dimensie": "l²mQ⁻²",
+      "soort": "speciale naam en symbool"
+    },
+    {
+      "grootheid": "kracht",
+      "eenheid": "newton",
+      "symbool": "N",
+      "uitdrukking_si": "m·kg·s⁻²",
+      "in_si_grondeenheden": "m·kg·s⁻²",
+      "dimensie": "lmt⁻²",
+      "soort": "speciale naam en symbool"
+    },
+    {
+      "grootheid": "energie, arbeid, warmte",
+      "eenheid": "joule",
+      "symbool": "J",
+      "uitdrukking_si": "N·m",
+      "in_si_grondeenheden": "m²·kg·s⁻²",
+      "dimensie": "l²mt⁻²",
+      "soort": "speciale naam en symbool"
+    },
+    {
+      "grootheid": "vermogen",
+      "eenheid": "watt",
+      "symbool": "W",
+      "uitdrukking_si": "J·s⁻¹",
+      "in_si_grondeenheden": "m²·kg·s⁻³",
+      "dimensie": "l²mt⁻³",
+      "soort": "speciale naam en symbool"
+    },
+    {
+      "grootheid": "lichtsterkte",
+      "eenheid": "candela",
+      "symbool": "cd",
+      "uitdrukking_si": "cd",
+      "in_si_grondeenheden": "cd",
+      "dimensie": "l²mt⁻³",
+      "soort": "speciale naam en symbool"
+    },
+    {
+      "grootheid": "lichtstroom",
+      "eenheid": "lumen",
+      "symbool": "lm",
+      "uitdrukking_si": "cd·sr",
+      "in_si_grondeenheden": "cd·sr",
+      "dimensie": "l²mt⁻³",
+      "soort": "speciale naam en symbool"
+    },
+    {
+      "grootheid": "druk, mechanische spanning",
+      "eenheid": "pascal",
+      "symbool": "Pa",
+      "uitdrukking_si": "N·m⁻²",
+      "in_si_grondeenheden": "m⁻¹·kg·s⁻²",
+      "dimensie": "l⁻¹mt⁻²",
+      "soort": "speciale naam en symbool"
+    },
+    {
+      "grootheid": "magnetische fluxdichtheid, magnetische inductie",
+      "eenheid": "tesla",
+      "symbool": "T",
+      "uitdrukking_si": "V·s·m⁻²",
+      "in_si_grondeenheden": "kg·s⁻²·A⁻¹",
+      "dimensie": "mQ⁻¹t⁻¹",
+      "soort": "speciale naam en symbool"
+    },
+    {
+      "grootheid": "elektrische spanning, elektromotorische kracht",
+      "eenheid": "volt",
+      "symbool": "V",
+      "uitdrukking_si": "W·A⁻¹",
+      "in_si_grondeenheden": "m²·kg·s⁻³·A⁻¹",
+      "dimensie": "l²mQ⁻¹t⁻²",
+      "soort": "speciale naam en symbool"
+    },
+    {
+      "grootheid": "magnetische flux",
+      "eenheid": "weber",
+      "symbool": "Wb",
+      "uitdrukking_si": "V·s",
+      "in_si_grondeenheden": "m²·kg·s⁻²·A⁻¹",
+      "dimensie": "l²mQ⁻¹t⁻¹",
+      "soort": "speciale naam en symbool"
+    },
+    {
+      "grootheid": "weerstand",
+      "eenheid": "ohm",
+      "symbool": "Ω",
+      "uitdrukking_si": "V·A⁻¹",
+      "in_si_grondeenheden": "m²·kg·s⁻³·A⁻²",
+      "dimensie": "l²mQ⁻²t⁻¹",
+      "soort": "speciale naam en symbool"
+    },
+    {
+      "grootheid": "elektrische geleidbaarheid",
+      "eenheid": "siemens",
+      "symbool": "S",
+      "uitdrukking_si": "A·V⁻¹",
+      "in_si_grondeenheden": "m⁻²·kg⁻¹·s³·A²",
+      "dimensie": "l⁻²m⁻¹Q²t",
+      "soort": "speciale naam en symbool"
+    },
+    {
+      "grootheid": "elektrische capaciteit",
+      "eenheid": "farad",
+      "symbool": "F",
+      "uitdrukking_si": "C·V⁻¹",
+      "in_si_grondeenheden": "m⁻²·kg⁻¹·s⁴·A²",
+      "dimensie": "l⁻²m⁻¹Q²t²",
+      "soort": "speciale naam en symbool"
+    },
+    {
+      "grootheid": "specifieke lichtstroom",
+      "eenheid": "lumen per watt",
+      "symbool": "lm·W⁻¹",
+      "uitdrukking_si": "lm·W⁻¹",
+      "in_si_grondeenheden": "lm·W⁻¹",
+      "dimensie": "",
+      "soort": "andere (afgeleide) eenheid"
+    },
+    {
+      "grootheid": "oppervlak",
+      "eenheid": "vierkante meter",
+      "symbool": "m²",
+      "uitdrukking_si": "m²",
+      "in_si_grondeenheden": "m²",
+      "dimensie": "l²",
+      "soort": "andere (afgeleide) eenheid"
+    },
+    {
+      "grootheid": "inhoud",
+      "eenheid": "kubieke meter",
+      "symbool": "m³",
+      "uitdrukking_si": "m³",
+      "in_si_grondeenheden": "m³",
+      "dimensie": "l³",
+      "soort": "andere (afgeleide) eenheid"
+    },
+    {
+      "grootheid": "molair volume",
+      "eenheid": "kubieke meter per mol",
+      "symbool": "m³·mol⁻¹",
+      "uitdrukking_si": "m³·mol⁻¹",
+      "in_si_grondeenheden": "m³·mol⁻¹",
+      "dimensie": "l³",
+      "soort": "andere (afgeleide) eenheid"
+    },
+    {
+      "grootheid": "golfgetal",
+      "eenheid": "per meter",
+      "symbool": "m⁻¹",
+      "uitdrukking_si": "m⁻¹",
+      "in_si_grondeenheden": "m⁻¹",
+      "dimensie": "l⁻¹",
+      "soort": "andere (afgeleide) eenheid"
+    },
+    {
+      "grootheid": "concentratie",
+      "eenheid": "mol per kubieke meter",
+      "symbool": "mol·m⁻³",
+      "uitdrukking_si": "mol·m⁻³",
+      "in_si_grondeenheden": "mol·m⁻³",
+      "dimensie": "L⁻³",
+      "soort": "andere (afgeleide) eenheid"
+    },
+    {
+      "grootheid": "hoeksnelheid",
+      "eenheid": "radialen per seconde",
+      "symbool": "s⁻¹, rad·s⁻¹",
+      "uitdrukking_si": "s⁻¹, rad·s⁻¹",
+      "in_si_grondeenheden": "s⁻¹, rad·s⁻¹",
+      "dimensie": "t⁻¹",
+      "soort": "andere (afgeleide) eenheid"
+    },
+    {
+      "grootheid": "soortelijk volume",
+      "eenheid": "kubieke meter per kilogram",
+      "symbool": "m³·kg⁻¹",
+      "uitdrukking_si": "m³·kg⁻¹",
+      "in_si_grondeenheden": "m³·kg⁻¹",
+      "dimensie": "l³m⁻¹",
+      "soort": "andere (afgeleide) eenheid"
+    },
+    {
+      "grootheid": "dichtheid, soortelijke massa",
+      "eenheid": "kilogram per kubieke meter",
+      "symbool": "kg·m⁻³",
+      "uitdrukking_si": "kg·m⁻³",
+      "in_si_grondeenheden": "kg·m⁻³",
+      "dimensie": "l⁻³m",
+      "soort": "andere (afgeleide) eenheid"
+    },
+    {
+      "grootheid": "elektrische ladingsdichtheid",
+      "eenheid": "coulomb per kubieke meter",
+      "symbool": "C·m⁻³",
+      "uitdrukking_si": "C·m⁻³",
+      "in_si_grondeenheden": "m⁻³·s·A",
+      "dimensie": "l⁻³Q",
+      "soort": "andere (afgeleide) eenheid"
+    },
+    {
+      "grootheid": "snelheid",
+      "eenheid": "meter per seconde",
+      "symbool": "m·s⁻¹",
+      "uitdrukking_si": "m·s⁻¹",
+      "in_si_grondeenheden": "m·s⁻¹",
+      "dimensie": "lt⁻¹",
+      "soort": "andere (afgeleide) eenheid"
+    },
+    {
+      "grootheid": "versnelling",
+      "eenheid": "meter per seconde kwadraat",
+      "symbool": "m·s⁻²",
+      "uitdrukking_si": "m·s⁻²",
+      "in_si_grondeenheden": "m·s⁻²",
+      "dimensie": "lt⁻²",
+      "soort": "andere (afgeleide) eenheid"
+    },
+    {
+      "grootheid": "kinematische viscositeit, diffussiecoëfficiënt",
+      "eenheid": "vierkante meter per seconde",
+      "symbool": "m²·s⁻¹",
+      "uitdrukking_si": "m²·s⁻¹",
+      "in_si_grondeenheden": "m²·s⁻¹",
+      "dimensie": "l²t⁻¹",
+      "soort": "andere (afgeleide) eenheid"
+    },
+    {
+      "grootheid": "verbrandingswarmte",
+      "eenheid": "joule per kilogram",
+      "symbool": "J·kg⁻¹",
+      "uitdrukking_si": "J·kg⁻¹",
+      "in_si_grondeenheden": "m²·s⁻²",
+      "dimensie": "l²t⁻²",
+      "soort": "andere (afgeleide) eenheid"
+    },
+    {
+      "grootheid": "snelheid geabsorbeerde dosis",
+      "eenheid": "gray per seconde",
+      "symbool": "Gy·s⁻¹",
+      "uitdrukking_si": "Gy·s⁻¹",
+      "in_si_grondeenheden": "m²·s⁻³",
+      "dimensie": "l²t⁻³",
+      "soort": "andere (afgeleide) eenheid"
+    },
+    {
+      "grootheid": "blootstelling (aan röntgen- en gammastraling)",
+      "eenheid": "coulomb per kilogram",
+      "symbool": "C·kg⁻¹",
+      "uitdrukking_si": "C·kg⁻¹",
+      "in_si_grondeenheden": "kg⁻¹·s·A",
+      "dimensie": "m⁻¹Q",
+      "soort": "andere (afgeleide) eenheid"
+    },
+    {
+      "grootheid": "oppervlaktespanning",
+      "eenheid": "newton per meter",
+      "symbool": "N·m⁻¹= J·m⁻²",
+      "uitdrukking_si": "N·m⁻¹= J·m⁻²",
+      "in_si_grondeenheden": "kg·s⁻²",
+      "dimensie": "mt⁻²",
+      "soort": "andere (afgeleide) eenheid"
+    },
+    {
+      "grootheid": "luminantie",
+      "eenheid": "candela per vierkante meter",
+      "symbool": "cd·m⁻²",
+      "uitdrukking_si": "cd·m⁻²",
+      "in_si_grondeenheden": "cd·m⁻²",
+      "dimensie": "mt⁻³",
+      "soort": "andere (afgeleide) eenheid"
+    },
+    {
+      "grootheid": "permeabiliteit",
+      "eenheid": "henry per meter",
+      "symbool": "H·m⁻¹",
+      "uitdrukking_si": "H·m⁻¹",
+      "in_si_grondeenheden": "m·kg·s⁻²·A⁻²",
+      "dimensie": "lmQ⁻²",
+      "soort": "andere (afgeleide) eenheid"
+    },
+    {
+      "grootheid": "impuls, stoot",
+      "eenheid": "kilogrammeter per seconde",
+      "symbool": "kg m s⁻¹",
+      "uitdrukking_si": "kg m s⁻¹",
+      "in_si_grondeenheden": "kg m s⁻¹",
+      "dimensie": "lmt⁻¹",
+      "soort": "andere (afgeleide) eenheid"
+    },
+    {
+      "grootheid": "moment",
+      "eenheid": "newtonmeter",
+      "symbool": "N·m",
+      "uitdrukking_si": "N·m",
+      "in_si_grondeenheden": "m²·kg·s⁻²",
+      "dimensie": "l²mt⁻²",
+      "soort": "andere (afgeleide) eenheid"
+    },
+    {
+      "grootheid": "molaire energie",
+      "eenheid": "joule per mol",
+      "symbool": "J·mol⁻¹",
+      "uitdrukking_si": "J·mol⁻¹",
+      "in_si_grondeenheden": "m²·kg·s⁻²·mol⁻¹",
+      "dimensie": "l²mt⁻²",
+      "soort": "andere (afgeleide) eenheid"
+    },
+    {
+      "grootheid": "dynamische viscositeit",
+      "eenheid": "newtonseconde per vierkante meter",
+      "symbool": "N·s·m⁻²= Pa·s",
+      "uitdrukking_si": "N·s·m⁻²= Pa·s",
+      "in_si_grondeenheden": "m⁻¹·kg·s⁻¹",
+      "dimensie": "l⁻¹mt⁻¹",
+      "soort": "andere (afgeleide) eenheid"
+    },
+    {
+      "grootheid": "energiedichtheid",
+      "eenheid": "joule per kubieke meter",
+      "symbool": "J·m⁻³",
+      "uitdrukking_si": "J·m⁻³",
+      "in_si_grondeenheden": "m⁻¹·kg·s⁻²",
+      "dimensie": "l⁻¹mt⁻²",
+      "soort": "andere (afgeleide) eenheid"
+    },
+    {
+      "grootheid": "magnetische veldsterkte",
+      "eenheid": "ampère per meter",
+      "symbool": "A·m⁻¹",
+      "uitdrukking_si": "A·m⁻¹",
+      "in_si_grondeenheden": "A·m⁻¹",
+      "dimensie": "l⁻¹Qt⁻¹",
+      "soort": "andere (afgeleide) eenheid"
+    },
+    {
+      "grootheid": "elektrische stroomdichtheid",
+      "eenheid": "ampère per vierkante meter",
+      "symbool": "A·m⁻²",
+      "uitdrukking_si": "A·m⁻²",
+      "in_si_grondeenheden": "A·m⁻²",
+      "dimensie": "l⁻²Qt⁻¹",
+      "soort": "andere (afgeleide) eenheid"
+    },
+    {
+      "grootheid": "soortelijke warmte",
+      "eenheid": "joule per kelvinkilogram",
+      "symbool": "J·K⁻¹·kg⁻¹",
+      "uitdrukking_si": "J·K⁻¹·kg⁻¹",
+      "in_si_grondeenheden": "m²·s⁻²·K⁻¹",
+      "dimensie": "l²t⁻²Θ⁻¹",
+      "soort": "andere (afgeleide) eenheid"
+    },
+    {
+      "grootheid": "molaire geleiding",
+      "eenheid": "siemens per vierkante metermol",
+      "symbool": "S·m²·mol⁻¹",
+      "uitdrukking_si": "S·m²·mol⁻¹",
+      "in_si_grondeenheden": "kg⁻¹·mol⁻¹·s³·A²",
+      "dimensie": "m⁻¹Q²t",
+      "soort": "andere (afgeleide) eenheid"
+    },
+    {
+      "grootheid": "complex vermogen",
+      "eenheid": "voltampère",
+      "symbool": "V·A",
+      "uitdrukking_si": "V·A",
+      "in_si_grondeenheden": "m²·kg·s⁻³",
+      "dimensie": "l²mt⁻³",
+      "soort": "andere (afgeleide) eenheid"
+    },
+    {
+      "grootheid": "elektrische veldsterkte",
+      "eenheid": "volt per meter",
+      "symbool": "V·m⁻¹",
+      "uitdrukking_si": "V·m⁻¹",
+      "in_si_grondeenheden": "m·kg·s⁻³·A⁻¹",
+      "dimensie": "lmQ⁻¹t⁻²",
+      "soort": "andere (afgeleide) eenheid"
+    },
+    {
+      "grootheid": "elektrische geleiding",
+      "eenheid": "siemens per meter",
+      "symbool": "S·m⁻¹",
+      "uitdrukking_si": "S·m⁻¹",
+      "in_si_grondeenheden": "m⁻³·kg⁻¹·s³·A²",
+      "dimensie": "l⁻³m⁻¹Q²t",
+      "soort": "andere (afgeleide) eenheid"
+    },
+    {
+      "grootheid": "permittiviteit",
+      "eenheid": "farad per meter",
+      "symbool": "F·m⁻¹",
+      "uitdrukking_si": "F·m⁻¹",
+      "in_si_grondeenheden": "m⁻³·kg⁻¹·s⁴·A²",
+      "dimensie": "l⁻³m⁻¹Q²t²",
+      "soort": "andere (afgeleide) eenheid"
+    },
+    {
+      "grootheid": "thermische geleiding",
+      "eenheid": "watt per meterkelvin",
+      "symbool": "W·m⁻¹·K⁻¹",
+      "uitdrukking_si": "W·m⁻¹·K⁻¹",
+      "in_si_grondeenheden": "m·kg·s⁻³·K⁻¹",
+      "dimensie": "lmt⁻³Θ⁻¹",
+      "soort": "andere (afgeleide) eenheid"
+    },
+    {
+      "grootheid": "warmtecapaciteit, entropie",
+      "eenheid": "joule per kelvin",
+      "symbool": "J·K⁻¹",
+      "uitdrukking_si": "J·K⁻¹",
+      "in_si_grondeenheden": "m²·kg·s⁻²·K⁻¹",
+      "dimensie": "l²mt⁻²Θ⁻¹",
+      "soort": "andere (afgeleide) eenheid"
+    },
+    {
+      "grootheid": "molaire warmtecapaciteit, molaire entropie",
+      "eenheid": "joule per kelvinmol",
+      "symbool": "J·K⁻¹·mol⁻¹",
+      "uitdrukking_si": "J·K⁻¹·mol⁻¹",
+      "in_si_grondeenheden": "m²·kg·s⁻²·K⁻¹·mol⁻¹",
+      "dimensie": "l²mt⁻²Θ⁻¹",
+      "soort": "andere (afgeleide) eenheid"
+    }
+  ],
+  "meta": {
+    "title": "SI-eenheden en natuurkundige grootheden - Free Download",
+    "description": "Natuurkundige grootheden met hun SI-eenheid (Nederlandse benaming), symbool, uitdrukking in SI-eenheden en SI-grondeenheden en dimensie, zowel eenheden met een speciale naam als afgeleide eenheden. Bron: Nederlandstalige Wikipedia. Contains 63 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "SI-eenheden en natuurkundige grootheden | ListBase",
+    "seo_description": "Download SI-eenheden en natuurkundige grootheden — 63 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 63 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://nl.wikipedia.org/wiki/Natuurkundige_grootheden_en_eenheden"
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 {
   "lang": "nl",
-  "generated": "2026-12-02T02:26:18.236Z",
-  "total_datasets": 599,
-  "total_records": 986352,
+  "generated": "2026-12-02T02:26:26.814Z",
+  "total_datasets": 600,
+  "total_records": 986415,
   "categories": [
     {
       "id": "agriculture",
@@ -98,7 +98,7 @@
     },
     {
       "id": "units",
-      "dataset_count": 8
+      "dataset_count": 9
     }
   ],
   "datasets": [
@@ -17984,6 +17984,34 @@
         "xlsx": {
           "name": "nl-schaal-van-beaufort-knmi_NL.xlsx",
           "size": 8519
+        }
+      }
+    },
+    {
+      "id": "nl-si-eenheden-en-grootheden",
+      "name": "SI-eenheden en natuurkundige grootheden",
+      "category": "units",
+      "record_count": 63,
+      "columns": [
+        "grootheid",
+        "eenheid",
+        "symbool",
+        "uitdrukking_si",
+        "in_si_grondeenheden",
+        "dimensie",
+        "soort"
+      ],
+      "source": "https://nl.wikipedia.org/wiki/Natuurkundige_grootheden_en_eenheden",
+      "updated": "2026-12",
+      "size": 19413,
+      "files": {
+        "csv": {
+          "name": "nl-si-eenheden-en-grootheden_NL.csv",
+          "size": 7404
+        },
+        "xlsx": {
+          "name": "nl-si-eenheden-en-grootheden_NL.xlsx",
+          "size": 10184
         }
       }
     }
