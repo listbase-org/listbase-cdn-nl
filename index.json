@@ -1,8 +1,8 @@
 {
   "lang": "nl",
-  "generated": "2026-12-02T02:26:26.814Z",
-  "total_datasets": 600,
-  "total_records": 986415,
+  "generated": "2026-12-02T02:26:35.810Z",
+  "total_datasets": 601,
+  "total_records": 986855,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "music",
@@ -7848,6 +7848,32 @@
         "xlsx": {
           "name": "nl-rechtbanken_NL.xlsx",
           "size": 6949
+        }
+      }
+    },
+    {
+      "id": "nl-standaardarresten-nederlandse-rechtspraak",
+      "name": "Belangrijke rechterlijke uitspraken in Nederland (standaardarresten)",
+      "category": "law",
+      "record_count": 440,
+      "columns": [
+        "naam",
+        "instantie",
+        "datum",
+        "rechtsgebied_onderwerp",
+        "kern"
+      ],
+      "source": "https://nl.wikipedia.org/wiki/Lijst_van_rechterlijke_uitspraken_(Nederland)",
+      "updated": "2026-12",
+      "size": 98541,
+      "files": {
+        "csv": {
+          "name": "nl-standaardarresten-nederlandse-rechtspraak_NL.csv",
+          "size": 47609
+        },
+        "xlsx": {
+          "name": "nl-standaardarresten-nederlandse-rechtspraak_NL.xlsx",
+          "size": 32596
         }
       }
     },
