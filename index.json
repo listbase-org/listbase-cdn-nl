@@ -1,8 +1,8 @@
 {
   "lang": "nl",
-  "generated": "2026-12-03T02:23:36.416Z",
-  "total_datasets": 602,
-  "total_records": 986916,
+  "generated": "2026-12-03T02:23:45.221Z",
+  "total_datasets": 603,
+  "total_records": 986934,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "law",
@@ -7468,6 +7468,29 @@
         "xlsx": {
           "name": "nl-afkortingen_NL.xlsx",
           "size": 70736
+        }
+      }
+    },
+    {
+      "id": "nl-nahuatl-woorden",
+      "name": "Nederlandse woorden uit het Nahuatl",
+      "category": "language",
+      "record_count": 18,
+      "columns": [
+        "woord",
+        "nahuatl"
+      ],
+      "source": "https://nl.wikipedia.org/wiki/Lijst_van_Nahuatl-woorden_in_de_Nederlandse_taal",
+      "updated": "2026-12",
+      "size": 2817,
+      "files": {
+        "csv": {
+          "name": "nl-nahuatl-woorden_NL.csv",
+          "size": 371
+        },
+        "xlsx": {
+          "name": "nl-nahuatl-woorden_NL.xlsx",
+          "size": 7023
         }
       }
     },
