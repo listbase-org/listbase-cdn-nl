@@ -1,8 +1,8 @@
 {
   "lang": "nl",
-  "generated": "2026-12-03T02:23:45.221Z",
-  "total_datasets": 603,
-  "total_records": 986934,
+  "generated": "2026-12-03T02:23:53.953Z",
+  "total_datasets": 604,
+  "total_records": 986958,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "law",
@@ -7587,6 +7587,29 @@
         "xlsx": {
           "name": "nl-talen_NL.xlsx",
           "size": 18887
+        }
+      }
+    },
+    {
+      "id": "nl-termen-voor-geldbedragen",
+      "name": "Nederlandse termen voor geldbedragen",
+      "category": "language",
+      "record_count": 24,
+      "columns": [
+        "bedrag",
+        "benamingen"
+      ],
+      "source": "https://nl.wikipedia.org/wiki/Lijst_van_Nederlandse_termen_voor_geldbedragen",
+      "updated": "2026-12",
+      "size": 4055,
+      "files": {
+        "csv": {
+          "name": "nl-termen-voor-geldbedragen_NL.csv",
+          "size": 1117
+        },
+        "xlsx": {
+          "name": "nl-termen-voor-geldbedragen_NL.xlsx",
+          "size": 7479
         }
       }
     },
