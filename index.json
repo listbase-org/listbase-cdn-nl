@@ -1,8 +1,8 @@
 {
   "lang": "nl",
-  "generated": "2026-12-04T02:25:18.327Z",
-  "total_datasets": 605,
-  "total_records": 986970,
+  "generated": "2026-12-04T02:25:26.912Z",
+  "total_datasets": 606,
+  "total_records": 986988,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "music",
@@ -7819,6 +7819,35 @@
         "xlsx": {
           "name": "nl-geregistreerde-criminaliteit-soort-misdrijf-2025_NL.xlsx",
           "size": 10608
+        }
+      }
+    },
+    {
+      "id": "nl-halt-jongeren-per-delictgroep-per-jaar",
+      "name": "Halt-jongeren per delictgroep per jaar (2008–2025)",
+      "category": "law",
+      "record_count": 18,
+      "columns": [
+        "jaar",
+        "totaal_halt_jongeren",
+        "geweldsmisdrijven",
+        "vernieling_en_openbare_orde",
+        "vermogensmisdrijven",
+        "baldadigheid",
+        "overtreding_leerplichtwet",
+        "vuurwerkovertredingen"
+      ],
+      "source": "https://opendata.cbs.nl/statline/#/CBS/nl/dataset/85993NED/table",
+      "updated": "2026-12",
+      "size": 7626,
+      "files": {
+        "csv": {
+          "name": "nl-halt-jongeren-per-delictgroep-per-jaar_NL.csv",
+          "size": 1166
+        },
+        "xlsx": {
+          "name": "nl-halt-jongeren-per-delictgroep-per-jaar_NL.xlsx",
+          "size": 7647
         }
       }
     },
