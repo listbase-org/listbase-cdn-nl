@@ -1,12 +1,12 @@
 {
   "lang": "nl",
-  "generated": "2026-12-03T02:23:53.953Z",
-  "total_datasets": 604,
-  "total_records": 986958,
+  "generated": "2026-12-04T02:25:18.327Z",
+  "total_datasets": 605,
+  "total_records": 986970,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "culture",
@@ -209,6 +209,34 @@
         "xlsx": {
           "name": "nl-appel-en-perenrassen-oogst-per-jaar_NL.xlsx",
           "size": 14257
+        }
+      }
+    },
+    {
+      "id": "nl-biologische-landbouw-per-jaar",
+      "name": "Biologische landbouw in Nederland per jaar (2015–2026)",
+      "category": "agriculture",
+      "record_count": 12,
+      "columns": [
+        "jaar",
+        "biologische_bedrijven",
+        "cultuurgrond_ha",
+        "akkerbouw_ha",
+        "tuinbouw_open_grond_ha",
+        "tuinbouw_onder_glas_ha",
+        "grasland_en_groenvoeder_ha"
+      ],
+      "source": "https://opendata.cbs.nl/statline/#/CBS/nl/dataset/85853NED/table",
+      "updated": "2026-12",
+      "size": 5304,
+      "files": {
+        "csv": {
+          "name": "nl-biologische-landbouw-per-jaar_NL.csv",
+          "size": 755
+        },
+        "xlsx": {
+          "name": "nl-biologische-landbouw-per-jaar_NL.xlsx",
+          "size": 7360
         }
       }
     },
