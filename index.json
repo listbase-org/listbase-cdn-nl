@@ -1,8 +1,8 @@
 {
   "lang": "nl",
-  "generated": "2026-12-04T02:25:26.912Z",
-  "total_datasets": 606,
-  "total_records": 986988,
+  "generated": "2026-12-04T02:25:36.125Z",
+  "total_datasets": 607,
+  "total_records": 987001,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "tech",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "time",
@@ -15668,6 +15668,37 @@
         "xlsx": {
           "name": "nl-ict-en-ai-gebruik-bedrijven-per-bedrijfstak-2025_NL.xlsx",
           "size": 10549
+        }
+      }
+    },
+    {
+      "id": "nl-internetgebruik-naar-persoonskenmerken-2026",
+      "name": "Internetgebruik naar leeftijd, geslacht en opleiding (2026)",
+      "category": "tech",
+      "record_count": 13,
+      "columns": [
+        "groep",
+        "kenmerk",
+        "dagelijks_internet_pct",
+        "smartphone_pct",
+        "sociale_netwerken_pct",
+        "whatsapp_berichten_pct",
+        "online_muziek_pct",
+        "films_series_kijken_pct",
+        "internetbankieren_pct",
+        "nooit_internet_gebruikt_pct"
+      ],
+      "source": "https://opendata.cbs.nl/statline/#/CBS/nl/dataset/84888NED/table",
+      "updated": "2026-12",
+      "size": 7799,
+      "files": {
+        "csv": {
+          "name": "nl-internetgebruik-naar-persoonskenmerken-2026_NL.csv",
+          "size": 1270
+        },
+        "xlsx": {
+          "name": "nl-internetgebruik-naar-persoonskenmerken-2026_NL.xlsx",
+          "size": 7693
         }
       }
     },

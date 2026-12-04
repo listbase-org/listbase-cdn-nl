@@ -1,0 +1,232 @@
+{
+  "id": "nl-internetgebruik-naar-persoonskenmerken-2026",
+  "name": "Internetgebruik naar leeftijd, geslacht en opleiding (2026)",
+  "title": "Internetgebruik naar leeftijd, geslacht en opleiding (2026)",
+  "description": "Percentage personen van 12 jaar en ouder in Nederland dat in 2026 dagelijks internet gebruikt, een smartphone gebruikt voor internet, sociale netwerken en WhatsApp gebruikt, online muziek luistert, films of series kijkt, internetbankiert of nooit internet heeft gebruikt (activiteiten in de afgelopen drie maanden), naar geslacht, leeftijdsgroep en onderwijsniveau. Bron: CBS StatLine, tabel 84888NED.",
+  "category": "tech",
+  "source": "https://opendata.cbs.nl/statline/#/CBS/nl/dataset/84888NED/table",
+  "source_url": "https://opendata.cbs.nl/statline/#/CBS/nl/dataset/84888NED/table",
+  "updated": "2026-12",
+  "record_count": 13,
+  "columns": [
+    {
+      "key": "groep",
+      "label": "Groep",
+      "type": "string"
+    },
+    {
+      "key": "kenmerk",
+      "label": "Kenmerk",
+      "type": "string"
+    },
+    {
+      "key": "dagelijks_internet_pct",
+      "label": "Dagelijks Internet Pct",
+      "type": "number"
+    },
+    {
+      "key": "smartphone_pct",
+      "label": "Smartphone Pct",
+      "type": "number"
+    },
+    {
+      "key": "sociale_netwerken_pct",
+      "label": "Sociale Netwerken Pct",
+      "type": "number"
+    },
+    {
+      "key": "whatsapp_berichten_pct",
+      "label": "Whatsapp Berichten Pct",
+      "type": "number"
+    },
+    {
+      "key": "online_muziek_pct",
+      "label": "Online Muziek Pct",
+      "type": "number"
+    },
+    {
+      "key": "films_series_kijken_pct",
+      "label": "Films Series Kijken Pct",
+      "type": "number"
+    },
+    {
+      "key": "internetbankieren_pct",
+      "label": "Internetbankieren Pct",
+      "type": "number"
+    },
+    {
+      "key": "nooit_internet_gebruikt_pct",
+      "label": "Nooit Internet Gebruikt Pct",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "groep": "Totaal",
+      "kenmerk": "Totaal personen",
+      "dagelijks_internet_pct": 96.8,
+      "smartphone_pct": 97.1,
+      "sociale_netwerken_pct": 76.5,
+      "whatsapp_berichten_pct": 96.1,
+      "online_muziek_pct": 77.4,
+      "films_series_kijken_pct": 72.1,
+      "internetbankieren_pct": 92.9,
+      "nooit_internet_gebruikt_pct": 0.9
+    },
+    {
+      "groep": "Geslacht",
+      "kenmerk": "Mannen",
+      "dagelijks_internet_pct": 96.9,
+      "smartphone_pct": 96.9,
+      "sociale_netwerken_pct": 73.8,
+      "whatsapp_berichten_pct": 95.5,
+      "online_muziek_pct": 80.3,
+      "films_series_kijken_pct": 72.4,
+      "internetbankieren_pct": 92.9,
+      "nooit_internet_gebruikt_pct": 0.8
+    },
+    {
+      "groep": "Geslacht",
+      "kenmerk": "Vrouwen",
+      "dagelijks_internet_pct": 96.7,
+      "smartphone_pct": 97.4,
+      "sociale_netwerken_pct": 79.2,
+      "whatsapp_berichten_pct": 96.7,
+      "online_muziek_pct": 74.4,
+      "films_series_kijken_pct": 71.8,
+      "internetbankieren_pct": 92.9,
+      "nooit_internet_gebruikt_pct": 0.9
+    },
+    {
+      "groep": "Leeftijd",
+      "kenmerk": "12 tot 25 jaar",
+      "dagelijks_internet_pct": 99.1,
+      "smartphone_pct": 99.4,
+      "sociale_netwerken_pct": 93.1,
+      "whatsapp_berichten_pct": 98.6,
+      "online_muziek_pct": 93.7,
+      "films_series_kijken_pct": 85.6,
+      "internetbankieren_pct": 84.4,
+      "nooit_internet_gebruikt_pct": 0
+    },
+    {
+      "groep": "Leeftijd",
+      "kenmerk": "25 tot 35 jaar",
+      "dagelijks_internet_pct": 100,
+      "smartphone_pct": 100,
+      "sociale_netwerken_pct": 91.5,
+      "whatsapp_berichten_pct": 99.6,
+      "online_muziek_pct": 94.2,
+      "films_series_kijken_pct": 91.4,
+      "internetbankieren_pct": 99.4,
+      "nooit_internet_gebruikt_pct": 0
+    },
+    {
+      "groep": "Leeftijd",
+      "kenmerk": "35 tot 45 jaar",
+      "dagelijks_internet_pct": 99.3,
+      "smartphone_pct": 99.3,
+      "sociale_netwerken_pct": 84.5,
+      "whatsapp_berichten_pct": 98.9,
+      "online_muziek_pct": 90.8,
+      "films_series_kijken_pct": 87.3,
+      "internetbankieren_pct": 98,
+      "nooit_internet_gebruikt_pct": 0.4
+    },
+    {
+      "groep": "Leeftijd",
+      "kenmerk": "45 tot 55 jaar",
+      "dagelijks_internet_pct": 98.4,
+      "smartphone_pct": 99.4,
+      "sociale_netwerken_pct": 82.7,
+      "whatsapp_berichten_pct": 98.5,
+      "online_muziek_pct": 84.2,
+      "films_series_kijken_pct": 84.8,
+      "internetbankieren_pct": 98.2,
+      "nooit_internet_gebruikt_pct": 0.2
+    },
+    {
+      "groep": "Leeftijd",
+      "kenmerk": "55 tot 65 jaar",
+      "dagelijks_internet_pct": 98,
+      "smartphone_pct": 98.6,
+      "sociale_netwerken_pct": 72,
+      "whatsapp_berichten_pct": 97.6,
+      "online_muziek_pct": 72,
+      "films_series_kijken_pct": 69.3,
+      "internetbankieren_pct": 95.6,
+      "nooit_internet_gebruikt_pct": 0.2
+    },
+    {
+      "groep": "Leeftijd",
+      "kenmerk": "65 tot 75 jaar",
+      "dagelijks_internet_pct": 95.4,
+      "smartphone_pct": 94.1,
+      "sociale_netwerken_pct": 56.4,
+      "whatsapp_berichten_pct": 93.6,
+      "online_muziek_pct": 56.3,
+      "films_series_kijken_pct": 44.7,
+      "internetbankieren_pct": 92.2,
+      "nooit_internet_gebruikt_pct": 1
+    },
+    {
+      "groep": "Leeftijd",
+      "kenmerk": "75 jaar of ouder",
+      "dagelijks_internet_pct": 83.4,
+      "smartphone_pct": 85.2,
+      "sociale_netwerken_pct": 41.2,
+      "whatsapp_berichten_pct": 81,
+      "online_muziek_pct": 34.4,
+      "films_series_kijken_pct": 24,
+      "internetbankieren_pct": 80.6,
+      "nooit_internet_gebruikt_pct": 5.8
+    },
+    {
+      "groep": "Onderwijsniveau",
+      "kenmerk": "Basis, vmbo, mbo1",
+      "dagelijks_internet_pct": 93,
+      "smartphone_pct": 93.7,
+      "sociale_netwerken_pct": 74.3,
+      "whatsapp_berichten_pct": 91.9,
+      "online_muziek_pct": 66.8,
+      "films_series_kijken_pct": 59.1,
+      "internetbankieren_pct": 81.1,
+      "nooit_internet_gebruikt_pct": 2.4
+    },
+    {
+      "groep": "Onderwijsniveau",
+      "kenmerk": "Havo, vwo, mbo2-4",
+      "dagelijks_internet_pct": 98.1,
+      "smartphone_pct": 98.3,
+      "sociale_netwerken_pct": 79.4,
+      "whatsapp_berichten_pct": 97.6,
+      "online_muziek_pct": 78.9,
+      "films_series_kijken_pct": 74.3,
+      "internetbankieren_pct": 97.1,
+      "nooit_internet_gebruikt_pct": 0.3
+    },
+    {
+      "groep": "Onderwijsniveau",
+      "kenmerk": "Hbo, wo",
+      "dagelijks_internet_pct": 99.1,
+      "smartphone_pct": 99.1,
+      "sociale_netwerken_pct": 76,
+      "whatsapp_berichten_pct": 98.4,
+      "online_muziek_pct": 86.3,
+      "films_series_kijken_pct": 82,
+      "internetbankieren_pct": 98.9,
+      "nooit_internet_gebruikt_pct": 0.1
+    }
+  ],
+  "meta": {
+    "title": "Internetgebruik naar leeftijd, geslacht en opleiding (2026) - Free Download",
+    "description": "Percentage personen van 12 jaar en ouder in Nederland dat in 2026 dagelijks internet gebruikt, een smartphone gebruikt voor internet, sociale netwerken en WhatsApp gebruikt, online muziek luistert, films of series kijkt, internetbankiert of nooit internet heeft gebruikt (activiteiten in de afgelopen drie maanden), naar geslacht, leeftijdsgroep en onderwijsniveau. Bron: CBS StatLine, tabel 84888NED. Contains 13 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Internetgebruik naar leeftijd, geslacht en opleiding (2026) | ListBase",
+    "seo_description": "Download Internetgebruik naar leeftijd, geslacht en opleiding (2026) — 13 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 13 records / 10 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://opendata.cbs.nl/statline/#/CBS/nl/dataset/84888NED/table"
+    ]
+  }
+}
