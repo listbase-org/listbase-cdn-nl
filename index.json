@@ -1,8 +1,8 @@
 {
   "lang": "nl",
-  "generated": "2026-12-05T02:26:10.573Z",
-  "total_datasets": 609,
-  "total_records": 987058,
+  "generated": "2026-12-05T02:26:19.834Z",
+  "total_datasets": 610,
+  "total_records": 987071,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "reference",
@@ -8498,6 +8498,46 @@
         "xlsx": {
           "name": "nl-premiers-van-belgie_NL.xlsx",
           "size": 10819
+        }
+      }
+    },
+    {
+      "id": "nl-provinciale-statenverkiezingen-2023-zetels-per-provincie",
+      "name": "Provinciale Statenverkiezingen 2023: zetels per provincie",
+      "category": "politics",
+      "record_count": 13,
+      "columns": [
+        "provincie",
+        "bbb",
+        "vvd",
+        "groenlinks",
+        "pvda",
+        "cda",
+        "pvv",
+        "d66",
+        "pvdd",
+        "sp",
+        "ja21",
+        "christenunie",
+        "sgp",
+        "fvd",
+        "volt",
+        "50plus",
+        "overig",
+        "totaal_zetels",
+        "opkomst_pct"
+      ],
+      "source": "https://nl.wikipedia.org/wiki/Provinciale_Statenverkiezingen_2023",
+      "updated": "2026-12",
+      "size": 8169,
+      "files": {
+        "csv": {
+          "name": "nl-provinciale-statenverkiezingen-2023-zetels-per-provincie_NL.csv",
+          "size": 1342
+        },
+        "xlsx": {
+          "name": "nl-provinciale-statenverkiezingen-2023-zetels-per-provincie_NL.xlsx",
+          "size": 7923
         }
       }
     },
