@@ -1,8 +1,8 @@
 {
   "lang": "nl",
-  "generated": "2026-12-05T02:26:02.128Z",
-  "total_datasets": 608,
-  "total_records": 987019,
+  "generated": "2026-12-05T02:26:10.573Z",
+  "total_datasets": 609,
+  "total_records": 987058,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "politics",
@@ -8233,6 +8233,29 @@
         "xlsx": {
           "name": "nl-osm-shop-music_NL.xlsx",
           "size": 14867
+        }
+      }
+    },
+    {
+      "id": "nl-popprijs-winnaars",
+      "name": "Winnaars van de Popprijs",
+      "category": "music",
+      "record_count": 39,
+      "columns": [
+        "jaar",
+        "winnaar"
+      ],
+      "source": "https://nl.wikipedia.org/wiki/Popprijs",
+      "updated": "2026-12",
+      "size": 3894,
+      "files": {
+        "csv": {
+          "name": "nl-popprijs-winnaars_NL.csv",
+          "size": 828
+        },
+        "xlsx": {
+          "name": "nl-popprijs-winnaars_NL.xlsx",
+          "size": 7565
         }
       }
     },
