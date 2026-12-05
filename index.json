@@ -1,8 +1,8 @@
 {
   "lang": "nl",
-  "generated": "2026-12-04T02:25:36.125Z",
-  "total_datasets": 607,
-  "total_records": 987001,
+  "generated": "2026-12-05T02:26:02.128Z",
+  "total_datasets": 608,
+  "total_records": 987019,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "reference",
@@ -8341,6 +8341,35 @@
         "xlsx": {
           "name": "nl-burgemeesters-2025-2029_NL.xlsx",
           "size": 24639
+        }
+      }
+    },
+    {
+      "id": "nl-eerste-kamerverkiezingen-2023-uitslag",
+      "name": "Uitslag Eerste Kamerverkiezingen 2023",
+      "category": "politics",
+      "record_count": 18,
+      "columns": [
+        "partij",
+        "stemwaarde_2023",
+        "pct_2023",
+        "zetels_2023",
+        "stemwaarde_2019",
+        "pct_2019",
+        "zetels_2019",
+        "verschil_zetels"
+      ],
+      "source": "https://nl.wikipedia.org/wiki/Eerste_Kamerverkiezingen_2023",
+      "updated": "2026-12",
+      "size": 6194,
+      "files": {
+        "csv": {
+          "name": "nl-eerste-kamerverkiezingen-2023-uitslag_NL.csv",
+          "size": 988
+        },
+        "xlsx": {
+          "name": "nl-eerste-kamerverkiezingen-2023-uitslag_NL.xlsx",
+          "size": 7702
         }
       }
     },
