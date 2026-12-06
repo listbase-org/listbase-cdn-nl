@@ -1,8 +1,8 @@
 {
   "lang": "nl",
-  "generated": "2026-12-06T02:30:01.481Z",
-  "total_datasets": 611,
-  "total_records": 987094,
+  "generated": "2026-12-06T02:30:10.494Z",
+  "total_datasets": 612,
+  "total_records": 987126,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "sports",
@@ -15094,6 +15094,38 @@
         "xlsx": {
           "name": "nl-hofjes_NL.xlsx",
           "size": 13836
+        }
+      }
+    },
+    {
+      "id": "nl-huishoudens-naar-type-per-jaar",
+      "name": "Particuliere huishoudens naar type (1995–2026)",
+      "category": "society",
+      "record_count": 32,
+      "columns": [
+        "jaar",
+        "particuliere_huishoudens",
+        "eenpersoonshuishoudens",
+        "meerpersoonshuishoudens_zonder_kinderen",
+        "meerpersoonshuishoudens_met_kinderen",
+        "niet_gehuwd_paar_zonder_kinderen",
+        "niet_gehuwd_paar_met_kinderen",
+        "gehuwd_paar_zonder_kinderen",
+        "gehuwd_paar_met_kinderen",
+        "eenouderhuishoudens",
+        "overige_huishoudens"
+      ],
+      "source": "https://opendata.cbs.nl/statline/#/CBS/nl/dataset/70133ned/table",
+      "updated": "2026-12",
+      "size": 18539,
+      "files": {
+        "csv": {
+          "name": "nl-huishoudens-naar-type-per-jaar_NL.csv",
+          "size": 3573
+        },
+        "xlsx": {
+          "name": "nl-huishoudens-naar-type-per-jaar_NL.xlsx",
+          "size": 9478
         }
       }
     },
