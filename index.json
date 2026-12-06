@@ -1,8 +1,8 @@
 {
   "lang": "nl",
-  "generated": "2026-12-06T02:30:10.494Z",
-  "total_datasets": 612,
-  "total_records": 987126,
+  "generated": "2026-12-06T02:30:19.984Z",
+  "total_datasets": 613,
+  "total_records": 987226,
   "categories": [
     {
       "id": "agriculture",
@@ -94,7 +94,7 @@
     },
     {
       "id": "transport",
-      "dataset_count": 36
+      "dataset_count": 37
     },
     {
       "id": "units",
@@ -17420,6 +17420,37 @@
         "xlsx": {
           "name": "nl-luchthavens_NL.xlsx",
           "size": 9169
+        }
+      }
+    },
+    {
+      "id": "nl-motorvoertuigenpark-sinds-1927",
+      "name": "Motorvoertuigenpark in Nederland sinds 1927",
+      "category": "transport",
+      "record_count": 100,
+      "columns": [
+        "jaar",
+        "totaal_motorvoertuigen_x1000",
+        "personenautos_x1000",
+        "motorfietsen_x1000",
+        "bedrijfsmotorvoertuigen_x1000",
+        "bestelautos_x1000",
+        "vrachtautos_x1000",
+        "trekkers_voor_oplegger_x1000",
+        "speciale_voertuigen_x1000",
+        "bussen_x1000"
+      ],
+      "source": "https://opendata.cbs.nl/statline/#/CBS/nl/dataset/82472NED/table",
+      "updated": "2026-12",
+      "size": 39379,
+      "files": {
+        "csv": {
+          "name": "nl-motorvoertuigenpark-sinds-1927_NL.csv",
+          "size": 7069
+        },
+        "xlsx": {
+          "name": "nl-motorvoertuigenpark-sinds-1927_NL.xlsx",
+          "size": 12298
         }
       }
     },
