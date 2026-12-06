@@ -1,8 +1,8 @@
 {
   "lang": "nl",
-  "generated": "2026-12-05T02:26:19.834Z",
-  "total_datasets": 610,
-  "total_records": 987071,
+  "generated": "2026-12-06T02:30:01.481Z",
+  "total_datasets": 611,
+  "total_records": 987094,
   "categories": [
     {
       "id": "agriculture",
@@ -22,7 +22,7 @@
     },
     {
       "id": "entertainment",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "environment",
@@ -3573,6 +3573,39 @@
         "xlsx": {
           "name": "nl-boekwinkels_NL.xlsx",
           "size": 38669
+        }
+      }
+    },
+    {
+      "id": "nl-culturele-hobbys-en-mediagebruik-2024",
+      "name": "Culturele hobby's en mediagebruik naar geslacht en leeftijd (2024)",
+      "category": "entertainment",
+      "record_count": 23,
+      "columns": [
+        "activiteit",
+        "soort",
+        "pct_totaal",
+        "pct_mannen",
+        "pct_vrouwen",
+        "pct_12_tot_20_jaar",
+        "pct_20_tot_30_jaar",
+        "pct_30_tot_40_jaar",
+        "pct_40_tot_50_jaar",
+        "pct_50_tot_60_jaar",
+        "pct_60_tot_70_jaar",
+        "pct_70_jaar_of_ouder"
+      ],
+      "source": "https://opendata.cbs.nl/statline/#/CBS/nl/dataset/86295NED/table",
+      "updated": "2026-12",
+      "size": 12421,
+      "files": {
+        "csv": {
+          "name": "nl-culturele-hobbys-en-mediagebruik-2024_NL.csv",
+          "size": 2800
+        },
+        "xlsx": {
+          "name": "nl-culturele-hobbys-en-mediagebruik-2024_NL.xlsx",
+          "size": 8580
         }
       }
     },
