@@ -1,0 +1,203 @@
+{
+  "id": "nl-zonnestroom-per-provincie-2025",
+  "name": "Zonnestroom per provincie (2025)",
+  "title": "Zonnestroom per provincie (2025)",
+  "description": "Aantal zonnestroominstallaties, opgesteld vermogen van zonnepanelen (kWp) en productie van zonnestroom (mln kWh) per provincie in 2025, totaal en uitgesplitst naar woningen en bedrijven. Bron: CBS StatLine, tabel 85005NED.",
+  "category": "tech",
+  "source": "https://opendata.cbs.nl/statline/#/CBS/nl/dataset/85005NED/table",
+  "source_url": "https://opendata.cbs.nl/statline/#/CBS/nl/dataset/85005NED/table",
+  "updated": "2026-12",
+  "record_count": 12,
+  "columns": [
+    {
+      "key": "provincie",
+      "label": "Provincie",
+      "type": "string"
+    },
+    {
+      "key": "installaties_totaal",
+      "label": "Installaties Totaal",
+      "type": "number"
+    },
+    {
+      "key": "vermogen_kwp_totaal",
+      "label": "Vermogen Kwp Totaal",
+      "type": "number"
+    },
+    {
+      "key": "productie_mln_kwh_totaal",
+      "label": "Productie Mln Kwh Totaal",
+      "type": "number"
+    },
+    {
+      "key": "installaties_woningen",
+      "label": "Installaties Woningen",
+      "type": "number"
+    },
+    {
+      "key": "vermogen_kwp_woningen",
+      "label": "Vermogen Kwp Woningen",
+      "type": "number"
+    },
+    {
+      "key": "productie_mln_kwh_woningen",
+      "label": "Productie Mln Kwh Woningen",
+      "type": "number"
+    },
+    {
+      "key": "vermogen_kwp_bedrijven",
+      "label": "Vermogen Kwp Bedrijven",
+      "type": "number"
+    },
+    {
+      "key": "productie_mln_kwh_bedrijven",
+      "label": "Productie Mln Kwh Bedrijven",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "provincie": "Groningen",
+      "installaties_totaal": 147296,
+      "vermogen_kwp_totaal": 2020632,
+      "productie_mln_kwh_totaal": 1636,
+      "installaties_woningen": 135326,
+      "vermogen_kwp_woningen": 516691,
+      "productie_mln_kwh_woningen": 461,
+      "vermogen_kwp_bedrijven": 1503941,
+      "productie_mln_kwh_bedrijven": 1175
+    },
+    {
+      "provincie": "Fryslân",
+      "installaties_totaal": 161123,
+      "vermogen_kwp_totaal": 1452521,
+      "productie_mln_kwh_totaal": 1317,
+      "installaties_woningen": 146631,
+      "vermogen_kwp_woningen": 595090,
+      "productie_mln_kwh_woningen": 548,
+      "vermogen_kwp_bedrijven": 857431,
+      "productie_mln_kwh_bedrijven": 769
+    },
+    {
+      "provincie": "Drenthe",
+      "installaties_totaal": 136577,
+      "vermogen_kwp_totaal": 1830538,
+      "productie_mln_kwh_totaal": 1502,
+      "installaties_woningen": 124579,
+      "vermogen_kwp_woningen": 521090,
+      "productie_mln_kwh_woningen": 469,
+      "vermogen_kwp_bedrijven": 1309447,
+      "productie_mln_kwh_bedrijven": 1033
+    },
+    {
+      "provincie": "Overijssel",
+      "installaties_totaal": 257100,
+      "vermogen_kwp_totaal": 2425600,
+      "productie_mln_kwh_totaal": 2092,
+      "installaties_woningen": 230669,
+      "vermogen_kwp_woningen": 1003219,
+      "productie_mln_kwh_woningen": 895,
+      "vermogen_kwp_bedrijven": 1422381,
+      "productie_mln_kwh_bedrijven": 1197
+    },
+    {
+      "provincie": "Flevoland",
+      "installaties_totaal": 89241,
+      "vermogen_kwp_totaal": 1346234,
+      "productie_mln_kwh_totaal": 1126,
+      "installaties_woningen": 82012,
+      "vermogen_kwp_woningen": 328444,
+      "productie_mln_kwh_woningen": 306,
+      "vermogen_kwp_bedrijven": 1017791,
+      "productie_mln_kwh_bedrijven": 820
+    },
+    {
+      "provincie": "Gelderland",
+      "installaties_totaal": 438968,
+      "vermogen_kwp_totaal": 3929660,
+      "productie_mln_kwh_totaal": 3548,
+      "installaties_woningen": 404841,
+      "vermogen_kwp_woningen": 1700219,
+      "productie_mln_kwh_woningen": 1568,
+      "vermogen_kwp_bedrijven": 2229442,
+      "productie_mln_kwh_bedrijven": 1980
+    },
+    {
+      "provincie": "Utrecht",
+      "installaties_totaal": 255228,
+      "vermogen_kwp_totaal": 1573111,
+      "productie_mln_kwh_totaal": 1450,
+      "installaties_woningen": 237385,
+      "vermogen_kwp_woningen": 866458,
+      "productie_mln_kwh_woningen": 834,
+      "vermogen_kwp_bedrijven": 706653,
+      "productie_mln_kwh_bedrijven": 616
+    },
+    {
+      "provincie": "Noord-Holland",
+      "installaties_totaal": 413525,
+      "vermogen_kwp_totaal": 2654609,
+      "productie_mln_kwh_totaal": 2466,
+      "installaties_woningen": 381801,
+      "vermogen_kwp_woningen": 1362671,
+      "productie_mln_kwh_woningen": 1300,
+      "vermogen_kwp_bedrijven": 1291938,
+      "productie_mln_kwh_bedrijven": 1165
+    },
+    {
+      "provincie": "Zuid-Holland",
+      "installaties_totaal": 519649,
+      "vermogen_kwp_totaal": 3468269,
+      "productie_mln_kwh_totaal": 3166,
+      "installaties_woningen": 480789,
+      "vermogen_kwp_woningen": 1752268,
+      "productie_mln_kwh_woningen": 1701,
+      "vermogen_kwp_bedrijven": 1716001,
+      "productie_mln_kwh_bedrijven": 1465
+    },
+    {
+      "provincie": "Zeeland",
+      "installaties_totaal": 103424,
+      "vermogen_kwp_totaal": 1127002,
+      "productie_mln_kwh_totaal": 1054,
+      "installaties_woningen": 92725,
+      "vermogen_kwp_woningen": 334748,
+      "productie_mln_kwh_woningen": 331,
+      "vermogen_kwp_bedrijven": 792254,
+      "productie_mln_kwh_bedrijven": 723
+    },
+    {
+      "provincie": "Noord-Brabant",
+      "installaties_totaal": 543901,
+      "vermogen_kwp_totaal": 4963399,
+      "productie_mln_kwh_totaal": 4391,
+      "installaties_woningen": 495822,
+      "vermogen_kwp_woningen": 2153398,
+      "productie_mln_kwh_woningen": 2019,
+      "vermogen_kwp_bedrijven": 2810001,
+      "productie_mln_kwh_bedrijven": 2372
+    },
+    {
+      "provincie": "Limburg",
+      "installaties_totaal": 256686,
+      "vermogen_kwp_totaal": 2221194,
+      "productie_mln_kwh_totaal": 1955,
+      "installaties_woningen": 237904,
+      "vermogen_kwp_woningen": 1023887,
+      "productie_mln_kwh_woningen": 969,
+      "vermogen_kwp_bedrijven": 1197307,
+      "productie_mln_kwh_bedrijven": 986
+    }
+  ],
+  "meta": {
+    "title": "Zonnestroom per provincie (2025) - Free Download",
+    "description": "Aantal zonnestroominstallaties, opgesteld vermogen van zonnepanelen (kWp) en productie van zonnestroom (mln kWh) per provincie in 2025, totaal en uitgesplitst naar woningen en bedrijven. Bron: CBS StatLine, tabel 85005NED. Contains 12 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Zonnestroom per provincie (2025) | ListBase",
+    "seo_description": "Download Zonnestroom per provincie (2025) — 12 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 12 records / 9 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://opendata.cbs.nl/statline/#/CBS/nl/dataset/85005NED/table"
+    ]
+  }
+}

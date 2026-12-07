@@ -1,8 +1,8 @@
 {
   "lang": "nl",
-  "generated": "2026-12-07T02:27:45.168Z",
-  "total_datasets": 615,
-  "total_records": 987288,
+  "generated": "2026-12-07T02:27:53.630Z",
+  "total_datasets": 616,
+  "total_records": 987300,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "tech",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "time",
@@ -16053,6 +16053,36 @@
         "xlsx": {
           "name": "nl-windmolenparken-noordzee_NL.xlsx",
           "size": 12123
+        }
+      }
+    },
+    {
+      "id": "nl-zonnestroom-per-provincie-2025",
+      "name": "Zonnestroom per provincie (2025)",
+      "category": "tech",
+      "record_count": 12,
+      "columns": [
+        "provincie",
+        "installaties_totaal",
+        "vermogen_kwp_totaal",
+        "productie_mln_kwh_totaal",
+        "installaties_woningen",
+        "vermogen_kwp_woningen",
+        "productie_mln_kwh_woningen",
+        "vermogen_kwp_bedrijven",
+        "productie_mln_kwh_bedrijven"
+      ],
+      "source": "https://opendata.cbs.nl/statline/#/CBS/nl/dataset/85005NED/table",
+      "updated": "2026-12",
+      "size": 6821,
+      "files": {
+        "csv": {
+          "name": "nl-zonnestroom-per-provincie-2025_NL.csv",
+          "size": 1168
+        },
+        "xlsx": {
+          "name": "nl-zonnestroom-per-provincie-2025_NL.xlsx",
+          "size": 7659
         }
       }
     },
