@@ -1,12 +1,12 @@
 {
   "lang": "nl",
-  "generated": "2026-12-07T02:27:36.528Z",
-  "total_datasets": 614,
-  "total_records": 987257,
+  "generated": "2026-12-07T02:27:45.168Z",
+  "total_datasets": 615,
+  "total_records": 987288,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "culture",
@@ -316,6 +316,32 @@
         "xlsx": {
           "name": "nl-landbouwtelling-provincies-2025_NL.xlsx",
           "size": 8700
+        }
+      }
+    },
+    {
+      "id": "nl-melkaanvoer-en-zuivelproductie-per-jaar",
+      "name": "Melkaanvoer bij zuivelfabrieken en kaasproductie per jaar (1995–2025)",
+      "category": "agriculture",
+      "record_count": 31,
+      "columns": [
+        "jaar",
+        "melkaanvoer_x1000_kg",
+        "vetgehalte_pct",
+        "eiwitgehalte_pct",
+        "fabriekskaas_x1000_kg"
+      ],
+      "source": "https://opendata.cbs.nl/statline/#/CBS/nl/dataset/7425zuiv/table",
+      "updated": "2026-12",
+      "size": 7494,
+      "files": {
+        "csv": {
+          "name": "nl-melkaanvoer-en-zuivelproductie-per-jaar_NL.csv",
+          "size": 1355
+        },
+        "xlsx": {
+          "name": "nl-melkaanvoer-en-zuivelproductie-per-jaar_NL.xlsx",
+          "size": 7765
         }
       }
     },
