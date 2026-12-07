@@ -1,8 +1,8 @@
 {
   "lang": "nl",
-  "generated": "2026-12-06T02:30:19.984Z",
-  "total_datasets": 613,
-  "total_records": 987226,
+  "generated": "2026-12-07T02:27:36.528Z",
+  "total_datasets": 614,
+  "total_records": 987257,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "education",
@@ -1373,6 +1373,40 @@
         "xlsx": {
           "name": "nl-aex-jaarkoersen_NL.xlsx",
           "size": 8230
+        }
+      }
+    },
+    {
+      "id": "nl-bbp-en-toegevoegde-waarde-per-bedrijfstak-per-jaar",
+      "name": "Bruto binnenlands product en toegevoegde waarde per bedrijfstak (1995–2025)",
+      "category": "economy",
+      "record_count": 31,
+      "columns": [
+        "jaar",
+        "bbp_mln_euro",
+        "bruto_toegevoegde_waarde_mln_euro",
+        "landbouw_bosbouw_visserij",
+        "nijverheid_en_energie",
+        "bouwnijverheid",
+        "handel_vervoer_horeca",
+        "informatie_communicatie",
+        "financiele_dienstverlening",
+        "onroerend_goed",
+        "zakelijke_dienstverlening",
+        "overheid_en_zorg",
+        "cultuur_recreatie_overige_diensten"
+      ],
+      "source": "https://opendata.cbs.nl/statline/#/CBS/nl/dataset/85865NED/table",
+      "updated": "2026-12",
+      "size": 18886,
+      "files": {
+        "csv": {
+          "name": "nl-bbp-en-toegevoegde-waarde-per-bedrijfstak-per-jaar_NL.csv",
+          "size": 3619
+        },
+        "xlsx": {
+          "name": "nl-bbp-en-toegevoegde-waarde-per-bedrijfstak-per-jaar_NL.xlsx",
+          "size": 9690
         }
       }
     },
