@@ -1,8 +1,8 @@
 {
   "lang": "nl",
-  "generated": "2026-12-08T02:31:14.491Z",
-  "total_datasets": 618,
-  "total_records": 987712,
+  "generated": "2026-12-08T02:31:22.825Z",
+  "total_datasets": 619,
+  "total_records": 987866,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "history",
@@ -7272,6 +7272,36 @@
         "xlsx": {
           "name": "nl-voormalige-ziekenhuizen_NL.xlsx",
           "size": 12258
+        }
+      }
+    },
+    {
+      "id": "nl-ziekenhuisopnamen-naar-diagnose-2023",
+      "name": "Ziekenhuisopnamen naar diagnose (ISHMT), 2023",
+      "category": "health",
+      "record_count": 154,
+      "columns": [
+        "code",
+        "diagnose",
+        "niveau",
+        "opnamen",
+        "opnamen_per_10000_inwoners",
+        "personen_met_opname",
+        "klinische_opnamen",
+        "verpleegdagen",
+        "gemiddelde_verpleegduur_dagen"
+      ],
+      "source": "https://opendata.cbs.nl/statline/#/CBS/nl/dataset/84068NED/table",
+      "updated": "2026-12",
+      "size": 51574,
+      "files": {
+        "csv": {
+          "name": "nl-ziekenhuisopnamen-naar-diagnose-2023_NL.csv",
+          "size": 14121
+        },
+        "xlsx": {
+          "name": "nl-ziekenhuisopnamen-naar-diagnose-2023_NL.xlsx",
+          "size": 16644
         }
       }
     },
