@@ -1,8 +1,8 @@
 {
   "lang": "nl",
-  "generated": "2026-12-08T02:31:04.881Z",
-  "total_datasets": 617,
-  "total_records": 987373,
+  "generated": "2026-12-08T02:31:14.491Z",
+  "total_datasets": 618,
+  "total_records": 987712,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "finance",
@@ -3941,6 +3941,35 @@
         "xlsx": {
           "name": "nl-energiecentrales_NL.xlsx",
           "size": 76407
+        }
+      }
+    },
+    {
+      "id": "nl-huishoudelijk-afval-per-gemeente-2025",
+      "name": "Huishoudelijk afval per gemeente per inwoner (2025)",
+      "category": "environment",
+      "record_count": 339,
+      "columns": [
+        "gemeente",
+        "totaal_kg_per_inwoner",
+        "restafval",
+        "grof_restafval",
+        "gft_afval",
+        "oud_papier_en_karton",
+        "verpakkingsglas",
+        "pmd_fractie"
+      ],
+      "source": "https://opendata.cbs.nl/statline/#/CBS/nl/dataset/83452NED/table",
+      "updated": "2026-12",
+      "size": 88797,
+      "files": {
+        "csv": {
+          "name": "nl-huishoudelijk-afval-per-gemeente-2025_NL.csv",
+          "size": 21120
+        },
+        "xlsx": {
+          "name": "nl-huishoudelijk-afval-per-gemeente-2025_NL.xlsx",
+          "size": 24005
         }
       }
     },
