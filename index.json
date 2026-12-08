@@ -1,8 +1,8 @@
 {
   "lang": "nl",
-  "generated": "2026-12-07T02:27:53.630Z",
-  "total_datasets": 616,
-  "total_records": 987300,
+  "generated": "2026-12-08T02:31:04.881Z",
+  "total_datasets": 617,
+  "total_records": 987373,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "language",
@@ -7325,6 +7325,37 @@
         "xlsx": {
           "name": "nl-gevechten-tachtigjarige-oorlog_NL.xlsx",
           "size": 17767
+        }
+      }
+    },
+    {
+      "id": "nl-gouverneurs-generaal-nederlands-indie",
+      "name": "Gouverneurs-generaal van Nederlands-Indië (1610–1949)",
+      "category": "history",
+      "record_count": 73,
+      "columns": [
+        "nr",
+        "naam",
+        "geboortejaar",
+        "sterfjaar",
+        "periode",
+        "begin_jaar",
+        "eind_jaar",
+        "overleden_in_functie",
+        "tijdvak",
+        "opmerking"
+      ],
+      "source": "https://nl.wikipedia.org/wiki/Lijst_van_gouverneurs-generaal_van_Nederlands-Indië",
+      "updated": "2026-12",
+      "size": 27385,
+      "files": {
+        "csv": {
+          "name": "nl-gouverneurs-generaal-nederlands-indie_NL.csv",
+          "size": 10474
+        },
+        "xlsx": {
+          "name": "nl-gouverneurs-generaal-nederlands-indie_NL.xlsx",
+          "size": 12321
         }
       }
     },
