@@ -1,8 +1,8 @@
 {
   "lang": "nl",
-  "generated": "2026-12-09T02:29:51.990Z",
-  "total_datasets": 620,
-  "total_records": 988089,
+  "generated": "2026-12-09T02:30:01.913Z",
+  "total_datasets": 621,
+  "total_records": 988703,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "law",
@@ -7679,6 +7679,29 @@
         "xlsx": {
           "name": "nl-afkortingen_NL.xlsx",
           "size": 70736
+        }
+      }
+    },
+    {
+      "id": "nl-franse-woorden-en-uitdrukkingen",
+      "name": "Franse woorden en uitdrukkingen in het Nederlands",
+      "category": "language",
+      "record_count": 614,
+      "columns": [
+        "woord_of_uitdrukking",
+        "betekenis"
+      ],
+      "source": "https://nl.wikipedia.org/wiki/Lijst_van_Franse_woorden_en_uitdrukkingen_in_de_Nederlandse_taal",
+      "updated": "2026-12",
+      "size": 69729,
+      "files": {
+        "csv": {
+          "name": "nl-franse-woorden-en-uitdrukkingen_NL.csv",
+          "size": 29372
+        },
+        "xlsx": {
+          "name": "nl-franse-woorden-en-uitdrukkingen_NL.xlsx",
+          "size": 27981
         }
       }
     },
