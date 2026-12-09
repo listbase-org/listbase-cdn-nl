@@ -1,8 +1,8 @@
 {
   "lang": "nl",
-  "generated": "2026-12-08T02:31:22.825Z",
-  "total_datasets": 619,
-  "total_records": 987866,
+  "generated": "2026-12-09T02:29:51.990Z",
+  "total_datasets": 620,
+  "total_records": 988089,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "politics",
@@ -8210,6 +8210,30 @@
         "xlsx": {
           "name": "nl-vicepresidenten-raad-van-state_NL.xlsx",
           "size": 8082
+        }
+      }
+    },
+    {
+      "id": "nl-3fm-awards-winnaars",
+      "name": "Winnaars van de 3FM Awards (2005–2026)",
+      "category": "music",
+      "record_count": 223,
+      "columns": [
+        "jaar",
+        "categorie",
+        "winnaar"
+      ],
+      "source": "https://nl.wikipedia.org/wiki/3FM_Awards",
+      "updated": "2026-12",
+      "size": 25333,
+      "files": {
+        "csv": {
+          "name": "nl-3fm-awards-winnaars_NL.csv",
+          "size": 9689
+        },
+        "xlsx": {
+          "name": "nl-3fm-awards-winnaars_NL.xlsx",
+          "size": 11876
         }
       }
     },
