@@ -1,8 +1,8 @@
 {
   "lang": "nl",
-  "generated": "2026-12-09T02:30:01.913Z",
-  "total_datasets": 621,
-  "total_records": 988703,
+  "generated": "2026-12-09T02:30:13.797Z",
+  "total_datasets": 622,
+  "total_records": 988723,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "music",
@@ -7997,6 +7997,37 @@
         "xlsx": {
           "name": "nl-belgische-ministers-van-justitie_NL.xlsx",
           "size": 12099
+        }
+      }
+    },
+    {
+      "id": "nl-gedetineerden-naar-misdrijf-per-jaar",
+      "name": "Gedetineerden op 30 september naar soort misdrijf (2005–2024)",
+      "category": "law",
+      "record_count": 20,
+      "columns": [
+        "jaar",
+        "totaal",
+        "vermogensmisdrijven",
+        "vernielingen_openbare_orde_gezag",
+        "gewelds_en_seksuele_misdrijven",
+        "overige_misdrijven_wvsr",
+        "verkeersmisdrijven",
+        "drugsmisdrijven",
+        "vuurwapenmisdrijven",
+        "overig_en_onbekend"
+      ],
+      "source": "https://opendata.cbs.nl/statline/#/CBS/nl/dataset/85841NED/table",
+      "updated": "2026-12",
+      "size": 9795,
+      "files": {
+        "csv": {
+          "name": "nl-gedetineerden-naar-misdrijf-per-jaar_NL.csv",
+          "size": 1540
+        },
+        "xlsx": {
+          "name": "nl-gedetineerden-naar-misdrijf-per-jaar_NL.xlsx",
+          "size": 7912
         }
       }
     },
