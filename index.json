@@ -1,8 +1,8 @@
 {
   "lang": "nl",
-  "generated": "2026-12-09T02:30:13.797Z",
-  "total_datasets": 622,
-  "total_records": 988723,
+  "generated": "2026-12-10T02:18:39.874Z",
+  "total_datasets": 623,
+  "total_records": 988739,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "sports",
@@ -15386,6 +15386,35 @@
         "xlsx": {
           "name": "nl-huwelijken-en-partnerschappen-per-jaar_NL.xlsx",
           "size": 8455
+        }
+      }
+    },
+    {
+      "id": "nl-kerkelijke-gezindte-en-kerkbezoek-per-jaar",
+      "name": "Kerkelijke gezindte en kerkbezoek in Nederland per jaar (2010–2025)",
+      "category": "society",
+      "record_count": 16,
+      "columns": [
+        "jaar",
+        "geen_kerkelijke_gezindte_pct",
+        "rooms_katholiek_pct",
+        "protestants_pct",
+        "islam_pct",
+        "overige_gezindte_pct",
+        "kerkbezoek_wekelijks_of_vaker_pct",
+        "kerkbezoek_zelden_of_nooit_pct"
+      ],
+      "source": "https://opendata.cbs.nl/statline/#/CBS/nl/dataset/82904NED/table",
+      "updated": "2026-12",
+      "size": 7237,
+      "files": {
+        "csv": {
+          "name": "nl-kerkelijke-gezindte-en-kerkbezoek-per-jaar_NL.csv",
+          "size": 815
+        },
+        "xlsx": {
+          "name": "nl-kerkelijke-gezindte-en-kerkbezoek-per-jaar_NL.xlsx",
+          "size": 7393
         }
       }
     },
