@@ -1,8 +1,8 @@
 {
   "lang": "nl",
-  "generated": "2026-12-10T02:18:39.874Z",
-  "total_datasets": 623,
-  "total_records": 988739,
+  "generated": "2026-12-10T02:18:48.814Z",
+  "total_datasets": 624,
+  "total_records": 988809,
   "categories": [
     {
       "id": "agriculture",
@@ -22,7 +22,7 @@
     },
     {
       "id": "entertainment",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "environment",
@@ -3584,6 +3584,35 @@
         "xlsx": {
           "name": "nl-achtbanen_NL.xlsx",
           "size": 11926
+        }
+      }
+    },
+    {
+      "id": "nl-attractieparken-in-nederland",
+      "name": "Attractieparken in Nederland (open en gesloten)",
+      "category": "entertainment",
+      "record_count": 70,
+      "columns": [
+        "attractiepark",
+        "plaats",
+        "provincie",
+        "parktype",
+        "geopend",
+        "gesloten",
+        "status",
+        "opmerkingen"
+      ],
+      "source": "https://nl.wikipedia.org/wiki/Lijst_van_attractieparken_in_Nederland",
+      "updated": "2026-12",
+      "size": 21461,
+      "files": {
+        "csv": {
+          "name": "nl-attractieparken-in-nederland_NL.csv",
+          "size": 7863
+        },
+        "xlsx": {
+          "name": "nl-attractieparken-in-nederland_NL.xlsx",
+          "size": 11572
         }
       }
     },
