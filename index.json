@@ -1,8 +1,8 @@
 {
   "lang": "nl",
-  "generated": "2026-12-10T02:18:48.814Z",
-  "total_datasets": 624,
-  "total_records": 988809,
+  "generated": "2026-12-10T02:18:58.400Z",
+  "total_datasets": 625,
+  "total_records": 988827,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "society",
@@ -15234,6 +15234,31 @@
         "xlsx": {
           "name": "nl-zwaarste-aardbevingen_NL.xlsx",
           "size": 8290
+        }
+      }
+    },
+    {
+      "id": "nl-zwaarste-aardbevingen-in-belgie",
+      "name": "Zwaarste aardbevingen in België",
+      "category": "science",
+      "record_count": 18,
+      "columns": [
+        "magnitude_richter",
+        "datum",
+        "epicentrum",
+        "jaar"
+      ],
+      "source": "https://nl.wikipedia.org/wiki/Lijst_van_zwaarste_aardbevingen_in_België",
+      "updated": "2026-12",
+      "size": 4166,
+      "files": {
+        "csv": {
+          "name": "nl-zwaarste-aardbevingen-in-belgie_NL.csv",
+          "size": 814
+        },
+        "xlsx": {
+          "name": "nl-zwaarste-aardbevingen-in-belgie_NL.xlsx",
+          "size": 7460
         }
       }
     },
