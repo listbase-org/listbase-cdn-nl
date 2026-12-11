@@ -1,8 +1,8 @@
 {
   "lang": "nl",
-  "generated": "2026-12-10T02:18:58.400Z",
-  "total_datasets": 625,
-  "total_records": 988827,
+  "generated": "2026-12-11T02:22:02.046Z",
+  "total_datasets": 626,
+  "total_records": 989315,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "education",
@@ -1433,6 +1433,38 @@
         "xlsx": {
           "name": "nl-bbp-en-toegevoegde-waarde-per-bedrijfstak-per-jaar_NL.xlsx",
           "size": 9690
+        }
+      }
+    },
+    {
+      "id": "nl-consumentenvertrouwen-per-maand",
+      "name": "Consumentenvertrouwen in Nederland per maand (1986–2026)",
+      "category": "economy",
+      "record_count": 488,
+      "columns": [
+        "periode",
+        "jaar",
+        "maand",
+        "consumentenvertrouwen",
+        "economisch_klimaat",
+        "koopbereidheid",
+        "economische_situatie_laatste_12_mnd",
+        "economische_situatie_komende_12_mnd",
+        "financiele_situatie_laatste_12_mnd",
+        "financiele_situatie_komende_12_mnd",
+        "gunstige_tijd_grote_aankopen"
+      ],
+      "source": "https://opendata.cbs.nl/statline/#/CBS/nl/dataset/83693NED/table",
+      "updated": "2026-12",
+      "size": 206866,
+      "files": {
+        "csv": {
+          "name": "nl-consumentenvertrouwen-per-maand_NL.csv",
+          "size": 33431
+        },
+        "xlsx": {
+          "name": "nl-consumentenvertrouwen-per-maand_NL.xlsx",
+          "size": 31256
         }
       }
     },
