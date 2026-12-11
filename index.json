@@ -1,8 +1,8 @@
 {
   "lang": "nl",
-  "generated": "2026-12-11T02:22:02.046Z",
-  "total_datasets": 626,
-  "total_records": 989315,
+  "generated": "2026-12-11T02:22:10.414Z",
+  "total_datasets": 627,
+  "total_records": 989331,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "education",
@@ -1592,6 +1592,35 @@
         "xlsx": {
           "name": "nl-strokartonfabrieken_NL.xlsx",
           "size": 14423
+        }
+      }
+    },
+    {
+      "id": "nl-toerisme-bijdrage-aan-economie-per-jaar",
+      "name": "Bijdrage van toerisme aan de Nederlandse economie per jaar (2010–2025)",
+      "category": "economy",
+      "record_count": 16,
+      "columns": [
+        "jaar",
+        "toegevoegde_waarde_toerisme_mln_euro",
+        "toeristische_bestedingen_mln_euro",
+        "recreatieve_bestedingen_huishoudens_mln_euro",
+        "aandeel_toerisme_in_toegevoegde_waarde_pct",
+        "toerisme_banen_x1000",
+        "toerisme_werkzame_personen_x1000",
+        "aandeel_toerisme_banen_pct"
+      ],
+      "source": "https://opendata.cbs.nl/statline/#/CBS/nl/dataset/85930NED/table",
+      "updated": "2026-12",
+      "size": 8731,
+      "files": {
+        "csv": {
+          "name": "nl-toerisme-bijdrage-aan-economie-per-jaar_NL.csv",
+          "size": 1140
+        },
+        "xlsx": {
+          "name": "nl-toerisme-bijdrage-aan-economie-per-jaar_NL.xlsx",
+          "size": 7641
         }
       }
     },
