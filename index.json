@@ -1,12 +1,12 @@
 {
   "lang": "nl",
-  "generated": "2026-12-14T02:28:11.858Z",
-  "total_datasets": 628,
-  "total_records": 989359,
+  "generated": "2026-12-14T02:28:20.987Z",
+  "total_datasets": 629,
+  "total_records": 989394,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "culture",
@@ -342,6 +342,36 @@
         "xlsx": {
           "name": "nl-melkaanvoer-en-zuivelproductie-per-jaar_NL.xlsx",
           "size": 7765
+        }
+      }
+    },
+    {
+      "id": "nl-mestafzet-buiten-landbouw-per-jaar",
+      "name": "Mestafzet buiten de Nederlandse landbouw per jaar (stikstof en fosfaat)",
+      "category": "agriculture",
+      "record_count": 35,
+      "columns": [
+        "jaar",
+        "stikstof_totaal_afzet_buiten_landbouw_mln_kg",
+        "stikstof_mestexport_netto_mln_kg",
+        "stikstof_hobby_en_particulieren_mln_kg",
+        "stikstof_mestverwerking_mln_kg",
+        "fosfaat_totaal_afzet_buiten_landbouw_mln_kg",
+        "fosfaat_mestexport_netto_mln_kg",
+        "fosfaat_hobby_en_particulieren_mln_kg",
+        "fosfaat_mestverwerking_mln_kg"
+      ],
+      "source": "https://opendata.cbs.nl/statline/#/CBS/nl/dataset/83655NED/table",
+      "updated": "2026-12",
+      "size": 18236,
+      "files": {
+        "csv": {
+          "name": "nl-mestafzet-buiten-landbouw-per-jaar_NL.csv",
+          "size": 2338
+        },
+        "xlsx": {
+          "name": "nl-mestafzet-buiten-landbouw-per-jaar_NL.xlsx",
+          "size": 8510
         }
       }
     },
