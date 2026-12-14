@@ -1,8 +1,8 @@
 {
   "lang": "nl",
-  "generated": "2026-12-14T02:28:20.987Z",
-  "total_datasets": 629,
-  "total_records": 989394,
+  "generated": "2026-12-14T02:28:29.706Z",
+  "total_datasets": 630,
+  "total_records": 989424,
   "categories": [
     {
       "id": "agriculture",
@@ -22,7 +22,7 @@
     },
     {
       "id": "entertainment",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "environment",
@@ -3990,6 +3990,31 @@
         "xlsx": {
           "name": "nl-succesvolste-nederlandse-films_NL.xlsx",
           "size": 8067
+        }
+      }
+    },
+    {
+      "id": "nl-wie-is-de-mol-seizoenen",
+      "name": "Wie is de Mol? – mol, winnaar en pot per seizoen",
+      "category": "entertainment",
+      "record_count": 30,
+      "columns": [
+        "seizoen",
+        "mol",
+        "winnaar",
+        "pot"
+      ],
+      "source": "https://nl.wikipedia.org/wiki/Lijst_van_seizoenen_van_Wie_is_de_Mol?",
+      "updated": "2026-12",
+      "size": 5651,
+      "files": {
+        "csv": {
+          "name": "nl-wie-is-de-mol-seizoenen_NL.csv",
+          "size": 1683
+        },
+        "xlsx": {
+          "name": "nl-wie-is-de-mol-seizoenen_NL.xlsx",
+          "size": 8228
         }
       }
     },
