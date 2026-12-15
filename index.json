@@ -1,12 +1,12 @@
 {
   "lang": "nl",
-  "generated": "2026-12-14T02:28:29.706Z",
-  "total_datasets": 630,
-  "total_records": 989424,
+  "generated": "2026-12-15T02:18:55.353Z",
+  "total_datasets": 631,
+  "total_records": 989455,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "culture",
@@ -209,6 +209,30 @@
         "xlsx": {
           "name": "nl-appel-en-perenrassen-oogst-per-jaar_NL.xlsx",
           "size": 14257
+        }
+      }
+    },
+    {
+      "id": "nl-belgische-landbouwhuisdierrassen",
+      "name": "Belgische landbouwhuisdierrassen",
+      "category": "agriculture",
+      "record_count": 31,
+      "columns": [
+        "ras",
+        "type_ras",
+        "wikidata"
+      ],
+      "source": "https://query.wikidata.org/",
+      "updated": "2026-12",
+      "size": 4685,
+      "files": {
+        "csv": {
+          "name": "nl-belgische-landbouwhuisdierrassen_NL.csv",
+          "size": 1291
+        },
+        "xlsx": {
+          "name": "nl-belgische-landbouwhuisdierrassen_NL.xlsx",
+          "size": 7688
         }
       }
     },
