@@ -1,8 +1,8 @@
 {
   "lang": "nl",
-  "generated": "2026-12-15T02:18:55.353Z",
-  "total_datasets": 631,
-  "total_records": 989455,
+  "generated": "2026-12-15T02:24:23.915Z",
+  "total_datasets": 632,
+  "total_records": 989506,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "tech",
@@ -16189,6 +16189,34 @@
         "xlsx": {
           "name": "nl-osm-shop-sports_NL.xlsx",
           "size": 32634
+        }
+      }
+    },
+    {
+      "id": "nl-topsporthallen",
+      "name": "Topsporthallen in Nederland",
+      "category": "sports",
+      "record_count": 51,
+      "columns": [
+        "sporthal",
+        "capaciteit",
+        "capaciteit_toelichting",
+        "plaats",
+        "bespeler",
+        "sporten",
+        "opening"
+      ],
+      "source": "https://nl.wikipedia.org/wiki/Lijst_van_topsporthallen_in_Nederland",
+      "updated": "2026-12",
+      "size": 14929,
+      "files": {
+        "csv": {
+          "name": "nl-topsporthallen_NL.csv",
+          "size": 5307
+        },
+        "xlsx": {
+          "name": "nl-topsporthallen_NL.xlsx",
+          "size": 10278
         }
       }
     },
