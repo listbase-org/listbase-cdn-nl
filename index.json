@@ -1,8 +1,8 @@
 {
   "lang": "nl",
-  "generated": "2026-12-15T02:24:23.915Z",
-  "total_datasets": 632,
-  "total_records": 989506,
+  "generated": "2026-12-16T02:15:52.816Z",
+  "total_datasets": 633,
+  "total_records": 989522,
   "categories": [
     {
       "id": "agriculture",
@@ -38,7 +38,7 @@
     },
     {
       "id": "geography",
-      "dataset_count": 46
+      "dataset_count": 47
     },
     {
       "id": "health",
@@ -6276,6 +6276,32 @@
         "xlsx": {
           "name": "nl-groningen-steden_NL.xlsx",
           "size": 9719
+        }
+      }
+    },
+    {
+      "id": "nl-hoogste-punten-per-provincie",
+      "name": "Hoogste punten per provincie in Nederland",
+      "category": "geography",
+      "record_count": 16,
+      "columns": [
+        "provincie",
+        "hoogste_punt",
+        "hoogte_m",
+        "type",
+        "gemeente"
+      ],
+      "source": "https://nl.wikipedia.org/wiki/Lijst_van_hoogste_punten_in_Nederland",
+      "updated": "2026-12",
+      "size": 4443,
+      "files": {
+        "csv": {
+          "name": "nl-hoogste-punten-per-provincie_NL.csv",
+          "size": 992
+        },
+        "xlsx": {
+          "name": "nl-hoogste-punten-per-provincie_NL.xlsx",
+          "size": 7496
         }
       }
     },
