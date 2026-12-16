@@ -1,8 +1,8 @@
 {
   "lang": "nl",
-  "generated": "2026-12-16T02:15:52.816Z",
-  "total_datasets": 633,
-  "total_records": 989522,
+  "generated": "2026-12-16T02:19:57.970Z",
+  "total_datasets": 634,
+  "total_records": 989544,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "finance",
@@ -4190,6 +4190,31 @@
         "xlsx": {
           "name": "nl-meren-en-plassen_NL.xlsx",
           "size": 182995
+        }
+      }
+    },
+    {
+      "id": "nl-nationale-parken",
+      "name": "Nationale parken in Nederland",
+      "category": "environment",
+      "record_count": 22,
+      "columns": [
+        "naam",
+        "provincie",
+        "grootte_ha",
+        "ingesteld"
+      ],
+      "source": "https://nl.wikipedia.org/wiki/Lijst_van_nationale_parken_in_Nederland",
+      "updated": "2026-12",
+      "size": 4929,
+      "files": {
+        "csv": {
+          "name": "nl-nationale-parken_NL.csv",
+          "size": 1486
+        },
+        "xlsx": {
+          "name": "nl-nationale-parken_NL.xlsx",
+          "size": 7696
         }
       }
     },
