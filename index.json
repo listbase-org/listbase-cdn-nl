@@ -1,8 +1,8 @@
 {
   "lang": "nl",
-  "generated": "2026-12-16T02:19:57.970Z",
-  "total_datasets": 634,
-  "total_records": 989544,
+  "generated": "2026-12-17T02:20:01.416Z",
+  "total_datasets": 635,
+  "total_records": 989662,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "society",
@@ -15198,6 +15198,38 @@
         "xlsx": {
           "name": "nl-belgische-uitvindingen_NL.xlsx",
           "size": 10151
+        }
+      }
+    },
+    {
+      "id": "nl-chemische-elementen",
+      "name": "Lijst van chemische elementen",
+      "category": "science",
+      "record_count": 118,
+      "columns": [
+        "atoomnummer",
+        "symbool",
+        "naam",
+        "periode",
+        "groep",
+        "atoommassa_g_mol",
+        "dichtheid_g_cm3",
+        "smeltpunt_c",
+        "kookpunt_c",
+        "jaar_ontdekking",
+        "ontdekker"
+      ],
+      "source": "https://nl.wikipedia.org/wiki/Lijst_van_chemische_elementen",
+      "updated": "2026-12",
+      "size": 39458,
+      "files": {
+        "csv": {
+          "name": "nl-chemische-elementen_NL.csv",
+          "size": 10242
+        },
+        "xlsx": {
+          "name": "nl-chemische-elementen_NL.xlsx",
+          "size": 15645
         }
       }
     },
