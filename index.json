@@ -1,8 +1,8 @@
 {
   "lang": "nl",
-  "generated": "2026-12-18T02:20:57.347Z",
-  "total_datasets": 636,
-  "total_records": 989738,
+  "generated": "2026-12-18T02:21:08.836Z",
+  "total_datasets": 637,
+  "total_records": 989910,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "history",
@@ -7257,6 +7257,35 @@
         "xlsx": {
           "name": "nl-zuid-holland-steden_NL.xlsx",
           "size": 13569
+        }
+      }
+    },
+    {
+      "id": "nl-belgische-ziekenhuizen",
+      "name": "Belgische ziekenhuizen per provincie",
+      "category": "health",
+      "record_count": 172,
+      "columns": [
+        "accreditation_number",
+        "hospital",
+        "campuses",
+        "municipality",
+        "province",
+        "hospital_type",
+        "beds",
+        "emergency_dept"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 54315,
+      "files": {
+        "csv": {
+          "name": "nl-belgische-ziekenhuizen_NL.csv",
+          "size": 20501
+        },
+        "xlsx": {
+          "name": "nl-belgische-ziekenhuizen_NL.xlsx",
+          "size": 17114
         }
       }
     },
