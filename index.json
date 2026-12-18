@@ -1,8 +1,8 @@
 {
   "lang": "nl",
-  "generated": "2026-12-17T02:20:01.416Z",
-  "total_datasets": 635,
-  "total_records": 989662,
+  "generated": "2026-12-18T02:20:57.347Z",
+  "total_datasets": 636,
+  "total_records": 989738,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "tech",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "time",
@@ -16353,6 +16353,34 @@
         "xlsx": {
           "name": "nl-computerspellen-ontwikkeld-in-nederland_NL.xlsx",
           "size": 16361
+        }
+      }
+    },
+    {
+      "id": "nl-elektriciteitscentrales-belgie",
+      "name": "Elektriciteitscentrales en windparken in België",
+      "category": "tech",
+      "record_count": 76,
+      "columns": [
+        "producer",
+        "plant",
+        "unit_type",
+        "primary_fuel",
+        "capacity_mwe",
+        "annual_production",
+        "commissioned"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 19693,
+      "files": {
+        "csv": {
+          "name": "nl-elektriciteitscentrales-belgie_NL.csv",
+          "size": 5592
+        },
+        "xlsx": {
+          "name": "nl-elektriciteitscentrales-belgie_NL.xlsx",
+          "size": 10477
         }
       }
     },

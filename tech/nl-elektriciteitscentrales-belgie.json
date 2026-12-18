@@ -1,0 +1,745 @@
+{
+  "id": "nl-elektriciteitscentrales-belgie",
+  "name": "Elektriciteitscentrales en windparken in België",
+  "title": "Elektriciteitscentrales en windparken in België",
+  "description": "Overzicht van thermische, nucleaire, waterkracht- en windenergiecentrales in België met producent, type, brandstof, nominaal vermogen (MWe) en jaarlijkse productie.",
+  "category": "tech",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 76,
+  "columns": [
+    {
+      "key": "producer",
+      "label": "Producer",
+      "type": "string"
+    },
+    {
+      "key": "plant",
+      "label": "Plant",
+      "type": "string"
+    },
+    {
+      "key": "unit_type",
+      "label": "Unit Type",
+      "type": "string"
+    },
+    {
+      "key": "primary_fuel",
+      "label": "Primary Fuel",
+      "type": "string"
+    },
+    {
+      "key": "capacity_mwe",
+      "label": "Capacity Mwe",
+      "type": "number"
+    },
+    {
+      "key": "annual_production",
+      "label": "Annual Production",
+      "type": "string"
+    },
+    {
+      "key": "commissioned",
+      "label": "Commissioned",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "producer": "Electrabel",
+      "plant": "Doel 1",
+      "unit_type": "Nucleair",
+      "primary_fuel": "Uranium",
+      "capacity_mwe": 445,
+      "annual_production": "1.172,5 GWh",
+      "commissioned": "1975-2025"
+    },
+    {
+      "producer": "Electrabel",
+      "plant": "Tihange 1",
+      "unit_type": "Nucleair",
+      "primary_fuel": "Uranium",
+      "capacity_mwe": 962,
+      "annual_production": "?",
+      "commissioned": "1975-2025"
+    },
+    {
+      "producer": "Electrabel",
+      "plant": "Doel 2",
+      "unit_type": "Nucleair",
+      "primary_fuel": "Uranium",
+      "capacity_mwe": 445,
+      "annual_production": "1.475,2 GWh",
+      "commissioned": "1975-2025"
+    },
+    {
+      "producer": "Electrabel",
+      "plant": "Doel 3",
+      "unit_type": "Nucleair",
+      "primary_fuel": "Uranium",
+      "capacity_mwe": 1006,
+      "annual_production": "3.755,5 GWh",
+      "commissioned": "1982-2022"
+    },
+    {
+      "producer": "Electrabel",
+      "plant": "Tihange 2",
+      "unit_type": "Nucleair",
+      "primary_fuel": "Uranium",
+      "capacity_mwe": 1008,
+      "annual_production": "?",
+      "commissioned": "1983-2023"
+    },
+    {
+      "producer": "Electrabel",
+      "plant": "Doel 4",
+      "unit_type": "Nucleair",
+      "primary_fuel": "Uranium",
+      "capacity_mwe": 1038,
+      "annual_production": "5.514,7 GWh",
+      "commissioned": "1985"
+    },
+    {
+      "producer": "Electrabel",
+      "plant": "Tihange 3",
+      "unit_type": "Nucleair",
+      "primary_fuel": "Uranium",
+      "capacity_mwe": 1046,
+      "annual_production": "?",
+      "commissioned": "1985"
+    },
+    {
+      "producer": "Electrabel",
+      "plant": "Amercœur",
+      "unit_type": "STEG",
+      "primary_fuel": "Gas",
+      "capacity_mwe": 437,
+      "annual_production": "?",
+      "commissioned": "1967"
+    },
+    {
+      "producer": "Electrabel",
+      "plant": "Centrale Drogenbos",
+      "unit_type": "STEG",
+      "primary_fuel": "Gas",
+      "capacity_mwe": 538,
+      "annual_production": "?",
+      "commissioned": "1993"
+    },
+    {
+      "producer": "Electrabel",
+      "plant": "Centrale Herdersbrug",
+      "unit_type": "STEG",
+      "primary_fuel": "Gas",
+      "capacity_mwe": 460,
+      "annual_production": "?",
+      "commissioned": "1998"
+    },
+    {
+      "producer": "Electrabel",
+      "plant": "Saint-Ghislain",
+      "unit_type": "STEG",
+      "primary_fuel": "Gas",
+      "capacity_mwe": 350,
+      "annual_production": "?",
+      "commissioned": "2000"
+    },
+    {
+      "producer": "Electrabel / BASF",
+      "plant": "Centrale Zandvliet",
+      "unit_type": "STEG",
+      "primary_fuel": "Gas",
+      "capacity_mwe": 395,
+      "annual_production": "?",
+      "commissioned": "2006"
+    },
+    {
+      "producer": "Electrabel / ArcelorMittal",
+      "plant": "Centrale Knippegroen",
+      "unit_type": "Klassiek",
+      "primary_fuel": "Hoogovengas",
+      "capacity_mwe": 305,
+      "annual_production": "?",
+      "commissioned": "2010"
+    },
+    {
+      "producer": "Electrabel / Total",
+      "plant": "Centrale Total",
+      "unit_type": "WKK",
+      "primary_fuel": "Gas",
+      "capacity_mwe": 129,
+      "annual_production": "?",
+      "commissioned": "2004"
+    },
+    {
+      "producer": "Electrabel / ExxonMobil",
+      "plant": "Centrale ExxonMobil",
+      "unit_type": "WKK",
+      "primary_fuel": "Gas",
+      "capacity_mwe": 140,
+      "annual_production": "?",
+      "commissioned": "2009"
+    },
+    {
+      "producer": "Direct Energie",
+      "plant": "Marcinelle Energie (Carsid)",
+      "unit_type": "STEG",
+      "primary_fuel": "Gas",
+      "capacity_mwe": 405,
+      "annual_production": "?",
+      "commissioned": "2012"
+    },
+    {
+      "producer": "Uniper (E.ON Benelux)",
+      "plant": "Centrale Vilvoorde",
+      "unit_type": "STEG",
+      "primary_fuel": "Gas",
+      "capacity_mwe": 385,
+      "annual_production": "?",
+      "commissioned": "2001"
+    },
+    {
+      "producer": "Essent / INEOS",
+      "plant": "Inesco , Zwijndrecht",
+      "unit_type": "STEG",
+      "primary_fuel": "Gas",
+      "capacity_mwe": 133,
+      "annual_production": "?",
+      "commissioned": "2007"
+    },
+    {
+      "producer": "T-Power",
+      "plant": "Centrale T-Power",
+      "unit_type": "STEG",
+      "primary_fuel": "Gas",
+      "capacity_mwe": 425,
+      "annual_production": "?",
+      "commissioned": "2011"
+    },
+    {
+      "producer": "EDF Luminus",
+      "plant": "Angleur",
+      "unit_type": "STEG en Klassiek",
+      "primary_fuel": "Gas",
+      "capacity_mwe": 117,
+      "annual_production": "?",
+      "commissioned": "1978"
+    },
+    {
+      "producer": "EDF Luminus",
+      "plant": "Gent-Ham",
+      "unit_type": "STEG en Klassiek",
+      "primary_fuel": "Gas",
+      "capacity_mwe": 158,
+      "annual_production": "?",
+      "commissioned": "1926"
+    },
+    {
+      "producer": "EDF Luminus",
+      "plant": "Centrale Ringvaart",
+      "unit_type": "STEG",
+      "primary_fuel": "Gas",
+      "capacity_mwe": 357,
+      "annual_production": "?",
+      "commissioned": "1998"
+    },
+    {
+      "producer": "EDF Luminus",
+      "plant": "Seraing",
+      "unit_type": "STEG",
+      "primary_fuel": "Gas",
+      "capacity_mwe": 400,
+      "annual_production": "?",
+      "commissioned": "1994"
+    },
+    {
+      "producer": "Stora Enso BMK",
+      "plant": "Gent",
+      "unit_type": "Biomassa",
+      "primary_fuel": "Biomassa",
+      "capacity_mwe": 10,
+      "annual_production": "?",
+      "commissioned": "2003"
+    },
+    {
+      "producer": "Stora Enso CFB",
+      "plant": "Gent",
+      "unit_type": "Biomassa",
+      "primary_fuel": "Biomassa & RDF",
+      "capacity_mwe": 40,
+      "annual_production": "?",
+      "commissioned": "2010"
+    },
+    {
+      "producer": "Bionerga",
+      "plant": "Oostende",
+      "unit_type": "Klassiek",
+      "primary_fuel": "Huisvuil",
+      "capacity_mwe": 18,
+      "annual_production": "?",
+      "commissioned": "2009"
+    },
+    {
+      "producer": "Electrawinds",
+      "plant": "Oostende",
+      "unit_type": "Dieselmotor",
+      "primary_fuel": "Dierlijke vetten",
+      "capacity_mwe": 18,
+      "annual_production": "?",
+      "commissioned": "2005"
+    },
+    {
+      "producer": "Electrawinds",
+      "plant": "Moeskroen",
+      "unit_type": "Dieselmotor",
+      "primary_fuel": "Dierlijke vetten",
+      "capacity_mwe": 18,
+      "annual_production": "?",
+      "commissioned": "2006"
+    },
+    {
+      "producer": "NPG Energy",
+      "plant": "Biopower Tongeren",
+      "unit_type": "Biomassa",
+      "primary_fuel": "Snijmaïs, mest, snijrogge",
+      "capacity_mwe": 2.8,
+      "annual_production": "21 GWh",
+      "commissioned": "2012"
+    },
+    {
+      "producer": "NPG Energy",
+      "plant": "NPG BIO II",
+      "unit_type": "Biomassa",
+      "primary_fuel": "-",
+      "capacity_mwe": 3,
+      "annual_production": "24 GWh",
+      "commissioned": "2014"
+    },
+    {
+      "producer": "NPG Energy",
+      "plant": "NPG BIO I",
+      "unit_type": "Biomassa",
+      "primary_fuel": "-",
+      "capacity_mwe": 2.4,
+      "annual_production": "19 GWh",
+      "commissioned": "2014"
+    },
+    {
+      "producer": "NPG Energy",
+      "plant": "NPG Bocholt",
+      "unit_type": "Biomassa",
+      "primary_fuel": "-",
+      "capacity_mwe": 3,
+      "annual_production": "24 GWh",
+      "commissioned": "2014"
+    },
+    {
+      "producer": "Ecopower",
+      "plant": "Eeklo WKK plantaardige olie",
+      "unit_type": "Biomassa",
+      "primary_fuel": "-",
+      "capacity_mwe": 0.2,
+      "annual_production": "0,4 GWh",
+      "commissioned": "2006"
+    },
+    {
+      "producer": "PLAN Wauters",
+      "plant": "Kortessem",
+      "unit_type": "Biomassa",
+      "primary_fuel": "Snijmaïs",
+      "capacity_mwe": 2.4,
+      "annual_production": "-",
+      "commissioned": "2010"
+    },
+    {
+      "producer": "Electrabel",
+      "plant": "Coo-Trois-Ponts",
+      "unit_type": "Pompcentrale",
+      "primary_fuel": "Waterkracht",
+      "capacity_mwe": 1164,
+      "annual_production": "?",
+      "commissioned": "1979"
+    },
+    {
+      "producer": "Lampiris",
+      "plant": "La Plate-Taille",
+      "unit_type": "Pompcentrale",
+      "primary_fuel": "Waterkracht",
+      "capacity_mwe": 144,
+      "annual_production": "?",
+      "commissioned": "1980"
+    },
+    {
+      "producer": "EDF Luminus",
+      "plant": "Ampsin - Neuville",
+      "unit_type": "Waterkracht",
+      "primary_fuel": "Waterkracht",
+      "capacity_mwe": 10,
+      "annual_production": "43.000 MWh",
+      "commissioned": "1965"
+    },
+    {
+      "producer": "EDF Luminus",
+      "plant": "Andenne",
+      "unit_type": "Waterkracht",
+      "primary_fuel": "Waterkracht",
+      "capacity_mwe": 9,
+      "annual_production": "38.000 MWh",
+      "commissioned": "1980"
+    },
+    {
+      "producer": "EDF Luminus",
+      "plant": "Floriffoux",
+      "unit_type": "Waterkracht",
+      "primary_fuel": "Waterkracht",
+      "capacity_mwe": 0.4,
+      "annual_production": "0,8 MWh",
+      "commissioned": "1993"
+    },
+    {
+      "producer": "EDF Luminus",
+      "plant": "Grand-Malades",
+      "unit_type": "Waterkracht",
+      "primary_fuel": "Waterkracht",
+      "capacity_mwe": 5,
+      "annual_production": "27.000 MWh",
+      "commissioned": "1988"
+    },
+    {
+      "producer": "EDF Luminus",
+      "plant": "Ivoz-Ramet",
+      "unit_type": "Waterkracht",
+      "primary_fuel": "Waterkracht",
+      "capacity_mwe": 10,
+      "annual_production": "40.000 MWh",
+      "commissioned": "1954"
+    },
+    {
+      "producer": "EDF Luminus",
+      "plant": "Lieze",
+      "unit_type": "Waterkracht",
+      "primary_fuel": "Waterkracht",
+      "capacity_mwe": 18,
+      "annual_production": "63.000 MWh",
+      "commissioned": "1980"
+    },
+    {
+      "producer": "EDF Luminus",
+      "plant": "Monsin",
+      "unit_type": "Waterkracht",
+      "primary_fuel": "Waterkracht",
+      "capacity_mwe": 18,
+      "annual_production": "65.500 MWh",
+      "commissioned": "1954"
+    },
+    {
+      "producer": "Ecopower",
+      "plant": "Rotselaar Molen Van Doren",
+      "unit_type": "Waterkracht",
+      "primary_fuel": "Waterkracht",
+      "capacity_mwe": 0.075,
+      "annual_production": "500 MWh",
+      "commissioned": "2004"
+    },
+    {
+      "producer": "Ecopower",
+      "plant": "Overijse Bovenslagrad IJse",
+      "unit_type": "Waterkracht",
+      "primary_fuel": "Waterkracht",
+      "capacity_mwe": 0.012,
+      "annual_production": "20 MWh",
+      "commissioned": "2003"
+    },
+    {
+      "producer": "C-Power",
+      "plant": "Noordzee",
+      "unit_type": "Wind op zee",
+      "primary_fuel": "Wind",
+      "capacity_mwe": 325,
+      "annual_production": "1.000.000 MWh",
+      "commissioned": "2013"
+    },
+    {
+      "producer": "Belwind",
+      "plant": "Noordzee",
+      "unit_type": "Wind op zee",
+      "primary_fuel": "Wind",
+      "capacity_mwe": 165,
+      "annual_production": "?",
+      "commissioned": "2010"
+    },
+    {
+      "producer": "Northwind",
+      "plant": "Noordzee",
+      "unit_type": "Wind op zee",
+      "primary_fuel": "Wind",
+      "capacity_mwe": 216,
+      "annual_production": "?",
+      "commissioned": "2014"
+    },
+    {
+      "producer": "Nobelwind",
+      "plant": "Noordzee",
+      "unit_type": "Wind op zee",
+      "primary_fuel": "Wind",
+      "capacity_mwe": 165,
+      "annual_production": "?",
+      "commissioned": "2017"
+    },
+    {
+      "producer": "Mermaid",
+      "plant": "Noordzee",
+      "unit_type": "Wind op zee",
+      "primary_fuel": "Wind",
+      "capacity_mwe": 235,
+      "annual_production": "",
+      "commissioned": "2020"
+    },
+    {
+      "producer": "Seastar",
+      "plant": "Noordzee",
+      "unit_type": "Wind op zee",
+      "primary_fuel": "Wind",
+      "capacity_mwe": 252,
+      "annual_production": "",
+      "commissioned": "2020"
+    },
+    {
+      "producer": "Northwester 2",
+      "plant": "Noordzee",
+      "unit_type": "Wind op zee",
+      "primary_fuel": "Wind",
+      "capacity_mwe": 219,
+      "annual_production": "",
+      "commissioned": "2020"
+    },
+    {
+      "producer": "Norther",
+      "plant": "Noordzee",
+      "unit_type": "Wind op zee",
+      "primary_fuel": "Wind",
+      "capacity_mwe": 370,
+      "annual_production": "",
+      "commissioned": "2019"
+    },
+    {
+      "producer": "Rentel",
+      "plant": "Noordzee",
+      "unit_type": "Wind op zee",
+      "primary_fuel": "Wind",
+      "capacity_mwe": 309,
+      "annual_production": "",
+      "commissioned": "2018"
+    },
+    {
+      "producer": "EDF Luminus",
+      "plant": "Berloz",
+      "unit_type": "Wind op land",
+      "primary_fuel": "Wind",
+      "capacity_mwe": 6,
+      "annual_production": "15.000 MWh",
+      "commissioned": "2009"
+    },
+    {
+      "producer": "EDF Luminus",
+      "plant": "Ciney",
+      "unit_type": "Wind op land",
+      "primary_fuel": "Wind",
+      "capacity_mwe": 10,
+      "annual_production": "19.000 MWh",
+      "commissioned": "2011"
+    },
+    {
+      "producer": "EDF Luminus",
+      "plant": "Dinant / Yvoir",
+      "unit_type": "Wind op land",
+      "primary_fuel": "Wind",
+      "capacity_mwe": 12,
+      "annual_production": "30.000 MWh",
+      "commissioned": "2007"
+    },
+    {
+      "producer": "EDF Luminus",
+      "plant": "Fosses-la-Ville /La Floreffe",
+      "unit_type": "Wind op land",
+      "primary_fuel": "Wind",
+      "capacity_mwe": 9,
+      "annual_production": "22.000 MWh",
+      "commissioned": "2010"
+    },
+    {
+      "producer": "EDF Luminus",
+      "plant": "Fernelmont",
+      "unit_type": "Wind op land",
+      "primary_fuel": "Wind",
+      "capacity_mwe": 7,
+      "annual_production": "14.000 MWh",
+      "commissioned": "2009"
+    },
+    {
+      "producer": "EDF Luminus",
+      "plant": "Gent ( Kluizendok )",
+      "unit_type": "Wind op land",
+      "primary_fuel": "Wind",
+      "capacity_mwe": 18,
+      "annual_production": "40.000 MWh",
+      "commissioned": "2005"
+    },
+    {
+      "producer": "EDF Luminus",
+      "plant": "Hamme",
+      "unit_type": "Wind op land",
+      "primary_fuel": "Wind",
+      "capacity_mwe": 4.6,
+      "annual_production": "9.000 MWh",
+      "commissioned": "2011"
+    },
+    {
+      "producer": "EDF Luminus",
+      "plant": "Ieper",
+      "unit_type": "Wind op land",
+      "primary_fuel": "Wind",
+      "capacity_mwe": 4.6,
+      "annual_production": "8.000 MWh",
+      "commissioned": "2009"
+    },
+    {
+      "producer": "EDF Luminus",
+      "plant": "Melle",
+      "unit_type": "Wind op land",
+      "primary_fuel": "Wind",
+      "capacity_mwe": 7,
+      "annual_production": "13.000 MWh",
+      "commissioned": "2009"
+    },
+    {
+      "producer": "EDF Luminus",
+      "plant": "Verlaine / Villers",
+      "unit_type": "Wind op land",
+      "primary_fuel": "Wind",
+      "capacity_mwe": 8,
+      "annual_production": "20.000 MWh",
+      "commissioned": "2009"
+    },
+    {
+      "producer": "EDF Luminus",
+      "plant": "Villers-le-Bouillet",
+      "unit_type": "Wind op land",
+      "primary_fuel": "Wind",
+      "capacity_mwe": 9,
+      "annual_production": "22.000 MWh",
+      "commissioned": "2005"
+    },
+    {
+      "producer": "EDF Luminus",
+      "plant": "Walcourt",
+      "unit_type": "Wind op land",
+      "primary_fuel": "Wind",
+      "capacity_mwe": 9,
+      "annual_production": "24.000 MWh",
+      "commissioned": "2005"
+    },
+    {
+      "producer": "EDF Luminus",
+      "plant": "Wanze",
+      "unit_type": "Wind op land",
+      "primary_fuel": "Wind",
+      "capacity_mwe": 3,
+      "annual_production": "6.000 MWh",
+      "commissioned": "2007"
+    },
+    {
+      "producer": "Ecopower",
+      "plant": "Eeklo Leidijkmolen",
+      "unit_type": "Wind op land",
+      "primary_fuel": "Wind",
+      "capacity_mwe": 1.8,
+      "annual_production": "3.250 MWh",
+      "commissioned": "2001"
+    },
+    {
+      "producer": "Ecopower",
+      "plant": "Eeklo Verheylegatmolen",
+      "unit_type": "Wind op land",
+      "primary_fuel": "Wind",
+      "capacity_mwe": 1.8,
+      "annual_production": "3.250 MWh",
+      "commissioned": "2001"
+    },
+    {
+      "producer": "Ecopower",
+      "plant": "Eeklo Honderdbundermolen",
+      "unit_type": "Wind op land",
+      "primary_fuel": "Wind",
+      "capacity_mwe": 0.6,
+      "annual_production": "950 MWh",
+      "commissioned": "2002"
+    },
+    {
+      "producer": "Ecopower",
+      "plant": "Eeklo 2",
+      "unit_type": "Wind op land",
+      "primary_fuel": "Wind",
+      "capacity_mwe": 4.6,
+      "annual_production": "10.000 MWh",
+      "commissioned": "2011"
+    },
+    {
+      "producer": "Ecopower (19,93%) ea.",
+      "plant": "Gent Kluizendok",
+      "unit_type": "Wind op land",
+      "primary_fuel": "Wind",
+      "capacity_mwe": 4.4,
+      "annual_production": "8.800 MWh",
+      "commissioned": "2005"
+    },
+    {
+      "producer": "Ecopower (33%) ea.",
+      "plant": "Gistel Gistelwind",
+      "unit_type": "Wind op land",
+      "primary_fuel": "Wind",
+      "capacity_mwe": 0.8,
+      "annual_production": "1.650 MWh",
+      "commissioned": "2007"
+    },
+    {
+      "producer": "Ecopower (25%) ea.",
+      "plant": "Essen - Kalmthout",
+      "unit_type": "Wind op land",
+      "primary_fuel": "Wind",
+      "capacity_mwe": 2,
+      "annual_production": "4.500 MWh",
+      "commissioned": "2012"
+    },
+    {
+      "producer": "Ecopower",
+      "plant": "Doornik",
+      "unit_type": "Wind op land",
+      "primary_fuel": "Wind",
+      "capacity_mwe": 4.6,
+      "annual_production": "10.000 MWh",
+      "commissioned": "2010"
+    },
+    {
+      "producer": "WindVision",
+      "plant": "Windturbinepark Estinnes",
+      "unit_type": "Wind op land",
+      "primary_fuel": "Wind",
+      "capacity_mwe": 66,
+      "annual_production": "187.000 MWh",
+      "commissioned": "2010"
+    }
+  ],
+  "meta": {
+    "title": "Elektriciteitscentrales en windparken in België - Free Download",
+    "description": "Overzicht van thermische, nucleaire, waterkracht- en windenergiecentrales in België met producent, type, brandstof, nominaal vermogen (MWe) en jaarlijkse productie. Contains 76 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Elektriciteitscentrales en windparken in België | ListBase",
+    "seo_description": "Download Elektriciteitscentrales en windparken in België — 76 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 76 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}
