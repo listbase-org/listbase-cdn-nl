@@ -1,8 +1,8 @@
 {
   "lang": "nl",
-  "generated": "2026-12-18T02:21:19.739Z",
-  "total_datasets": 638,
-  "total_records": 989958,
+  "generated": "2026-12-19T02:20:02.184Z",
+  "total_datasets": 639,
+  "total_records": 989989,
   "categories": [
     {
       "id": "agriculture",
@@ -98,7 +98,7 @@
     },
     {
       "id": "units",
-      "dataset_count": 9
+      "dataset_count": 10
     }
   ],
   "datasets": [
@@ -19086,6 +19086,29 @@
         "xlsx": {
           "name": "nl-si-eenheden-en-grootheden_NL.xlsx",
           "size": 10184
+        }
+      }
+    },
+    {
+      "id": "nl-typografische-lettergroottes",
+      "name": "Typografische lettergroottes en hun Nederlandse namen",
+      "category": "units",
+      "record_count": 31,
+      "columns": [
+        "size",
+        "name"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 3481,
+      "files": {
+        "csv": {
+          "name": "nl-typografische-lettergroottes_NL.csv",
+          "size": 820
+        },
+        "xlsx": {
+          "name": "nl-typografische-lettergroottes_NL.xlsx",
+          "size": 7427
         }
       }
     }
