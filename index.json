@@ -1,8 +1,8 @@
 {
   "lang": "nl",
-  "generated": "2026-12-20T02:22:43.610Z",
-  "total_datasets": 641,
-  "total_records": 990115,
+  "generated": "2026-12-20T02:23:01.627Z",
+  "total_datasets": 642,
+  "total_records": 990273,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "music",
@@ -8295,6 +8295,29 @@
         "xlsx": {
           "name": "nl-afkortingen-rechtspraak_NL.xlsx",
           "size": 8487
+        }
+      }
+    },
+    {
+      "id": "nl-afkortingen-wetten-en-regelingen",
+      "name": "Afkortingen voor wetten en regelingen in Nederland en België",
+      "category": "law",
+      "record_count": 158,
+      "columns": [
+        "abbreviation",
+        "meaning"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 17554,
+      "files": {
+        "csv": {
+          "name": "nl-afkortingen-wetten-en-regelingen_NL.csv",
+          "size": 7870
+        },
+        "xlsx": {
+          "name": "nl-afkortingen-wetten-en-regelingen_NL.xlsx",
+          "size": 11802
         }
       }
     },
