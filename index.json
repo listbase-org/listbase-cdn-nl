@@ -1,8 +1,8 @@
 {
   "lang": "nl",
-  "generated": "2026-12-19T02:20:10.814Z",
-  "total_datasets": 640,
-  "total_records": 990093,
+  "generated": "2026-12-20T02:22:43.610Z",
+  "total_datasets": 641,
+  "total_records": 990115,
   "categories": [
     {
       "id": "agriculture",
@@ -98,7 +98,7 @@
     },
     {
       "id": "units",
-      "dataset_count": 10
+      "dataset_count": 11
     }
   ],
   "datasets": [
@@ -19082,6 +19082,29 @@
         "xlsx": {
           "name": "nl-schaal-van-beaufort-knmi_NL.xlsx",
           "size": 8519
+        }
+      }
+    },
+    {
+      "id": "nl-schaal-van-mohs",
+      "name": "Schaal van Mohs — hardheid van metalen en mineralen",
+      "category": "units",
+      "record_count": 22,
+      "columns": [
+        "mohs_hardness",
+        "metals_or_minerals"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 4041,
+      "files": {
+        "csv": {
+          "name": "nl-schaal-van-mohs_NL.csv",
+          "size": 1284
+        },
+        "xlsx": {
+          "name": "nl-schaal-van-mohs_NL.xlsx",
+          "size": 7596
         }
       }
     },
