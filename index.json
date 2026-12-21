@@ -1,8 +1,8 @@
 {
   "lang": "nl",
-  "generated": "2026-12-20T02:23:01.627Z",
-  "total_datasets": 642,
-  "total_records": 990273,
+  "generated": "2026-12-21T02:23:58.866Z",
+  "total_datasets": 643,
+  "total_records": 990285,
   "categories": [
     {
       "id": "agriculture",
@@ -86,7 +86,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "tourism",
@@ -16973,6 +16973,32 @@
         "xlsx": {
           "name": "nl-feestdagen-en-gedenkdagen_NL.xlsx",
           "size": 45532
+        }
+      }
+    },
+    {
+      "id": "nl-oude-maandnamen",
+      "name": "Oude Nederlandse maandnamen",
+      "category": "time",
+      "record_count": 12,
+      "columns": [
+        "month",
+        "old_dutch_name",
+        "old_flemish_name",
+        "alternative_name",
+        "french_republican_derived_name"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 4279,
+      "files": {
+        "csv": {
+          "name": "nl-oude-maandnamen_NL.csv",
+          "size": 1006
+        },
+        "xlsx": {
+          "name": "nl-oude-maandnamen_NL.xlsx",
+          "size": 7390
         }
       }
     },
