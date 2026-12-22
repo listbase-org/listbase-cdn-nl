@@ -1,8 +1,8 @@
 {
   "lang": "nl",
-  "generated": "2026-12-22T02:27:45.747Z",
-  "total_datasets": 646,
-  "total_records": 990870,
+  "generated": "2026-12-22T02:27:49.764Z",
+  "total_datasets": 647,
+  "total_records": 991513,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "sports",
@@ -15944,6 +15944,30 @@
         "xlsx": {
           "name": "nl-osm-shop-charity_NL.xlsx",
           "size": 13240
+        }
+      }
+    },
+    {
+      "id": "nl-plaatsnamen-tijdens-carnaval",
+      "name": "Nederlandse plaatsnamen tijdens carnaval",
+      "category": "society",
+      "record_count": 643,
+      "columns": [
+        "place",
+        "carnival_name",
+        "note"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 74153,
+      "files": {
+        "csv": {
+          "name": "nl-plaatsnamen-tijdens-carnaval_NL.csv",
+          "size": 29821
+        },
+        "xlsx": {
+          "name": "nl-plaatsnamen-tijdens-carnaval_NL.xlsx",
+          "size": 29037
         }
       }
     },
