@@ -1,8 +1,8 @@
 {
   "lang": "nl",
-  "generated": "2026-12-23T02:27:36.409Z",
-  "total_datasets": 649,
-  "total_records": 992088,
+  "generated": "2026-12-23T02:27:45.706Z",
+  "total_datasets": 650,
+  "total_records": 992194,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "tech",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "time",
@@ -16807,6 +16807,39 @@
         "xlsx": {
           "name": "nl-windmolenparken-noordzee_NL.xlsx",
           "size": 12123
+        }
+      }
+    },
+    {
+      "id": "nl-zonneparken",
+      "name": "Zonne-energie-installaties in Nederland",
+      "category": "tech",
+      "record_count": 106,
+      "columns": [
+        "naam",
+        "ontwikkelaar_eigenaar",
+        "plaats",
+        "provincie",
+        "oppervlakte_ha",
+        "panelen_aantal",
+        "nominaal_vermogen_mw",
+        "jaaropbrengst_gwh",
+        "huishoudens",
+        "cf_procent",
+        "opening",
+        "status"
+      ],
+      "source": "https://nl.wikipedia.org/wiki/Lijst_van_zonne-energie-installaties_in_Nederland",
+      "updated": "2026-12",
+      "size": 43999,
+      "files": {
+        "csv": {
+          "name": "nl-zonneparken_NL.csv",
+          "size": 11588
+        },
+        "xlsx": {
+          "name": "nl-zonneparken_NL.xlsx",
+          "size": 14912
         }
       }
     },
