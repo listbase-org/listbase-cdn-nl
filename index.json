@@ -1,8 +1,8 @@
 {
   "lang": "nl",
-  "generated": "2026-12-22T02:27:49.764Z",
-  "total_datasets": 647,
-  "total_records": 991513,
+  "generated": "2026-12-23T02:27:26.073Z",
+  "total_datasets": 648,
+  "total_records": 991836,
   "categories": [
     {
       "id": "agriculture",
@@ -86,7 +86,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "tourism",
@@ -17221,6 +17221,30 @@
         "xlsx": {
           "name": "nl-suriname-feestdagen-completos_NL.xlsx",
           "size": 34511
+        }
+      }
+    },
+    {
+      "id": "nl-themadagen-en-weken",
+      "name": "Nederlandse (inter)nationale themadagen en -weken",
+      "category": "time",
+      "record_count": 323,
+      "columns": [
+        "maand",
+        "datum",
+        "themadag"
+      ],
+      "source": "https://nl.wikipedia.org/wiki/Lijst_van_Nederlandse_(inter-)nationale_themadagen_en_-weken",
+      "updated": "2026-12",
+      "size": 42810,
+      "files": {
+        "csv": {
+          "name": "nl-themadagen-en-weken_NL.csv",
+          "size": 20906
+        },
+        "xlsx": {
+          "name": "nl-themadagen-en-weken_NL.xlsx",
+          "size": 18030
         }
       }
     },
