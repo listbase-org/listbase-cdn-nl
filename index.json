@@ -1,8 +1,8 @@
 {
   "lang": "nl",
-  "generated": "2026-12-23T02:27:26.073Z",
-  "total_datasets": 648,
-  "total_records": 991836,
+  "generated": "2026-12-23T02:27:36.409Z",
+  "total_datasets": 649,
+  "total_records": 992088,
   "categories": [
     {
       "id": "agriculture",
@@ -86,7 +86,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "tourism",
@@ -17069,6 +17069,34 @@
         "xlsx": {
           "name": "nl-feestdagen-en-gedenkdagen_NL.xlsx",
           "size": 45532
+        }
+      }
+    },
+    {
+      "id": "nl-klokkenstoelen",
+      "name": "Klokkenstoelen in Nederland",
+      "category": "time",
+      "record_count": 252,
+      "columns": [
+        "plaats",
+        "provincie",
+        "dakvorm",
+        "aantal_klokken",
+        "jaar_klokken",
+        "rijksmonument",
+        "bijzonderheden"
+      ],
+      "source": "https://nl.wikipedia.org/wiki/Lijst_van_klokkenstoelen_in_Nederland",
+      "updated": "2026-12",
+      "size": 58287,
+      "files": {
+        "csv": {
+          "name": "nl-klokkenstoelen_NL.csv",
+          "size": 15209
+        },
+        "xlsx": {
+          "name": "nl-klokkenstoelen_NL.xlsx",
+          "size": 17617
         }
       }
     },
