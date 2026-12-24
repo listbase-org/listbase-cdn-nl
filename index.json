@@ -1,8 +1,8 @@
 {
   "lang": "nl",
-  "generated": "2026-12-23T02:27:45.706Z",
-  "total_datasets": 650,
-  "total_records": 992194,
+  "generated": "2026-12-24T02:22:28.673Z",
+  "total_datasets": 651,
+  "total_records": 992310,
   "categories": [
     {
       "id": "agriculture",
@@ -10,7 +10,7 @@
     },
     {
       "id": "culture",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "economy",
@@ -1137,6 +1137,30 @@
         "xlsx": {
           "name": "nl-kloosters_NL.xlsx",
           "size": 47365
+        }
+      }
+    },
+    {
+      "id": "nl-kunstcollecties",
+      "name": "Nederlandse kunstcollecties",
+      "category": "culture",
+      "record_count": 116,
+      "columns": [
+        "kunstcollectie",
+        "ook_bekend_als",
+        "letter"
+      ],
+      "source": "https://nl.wikipedia.org/wiki/Lijst_van_Nederlandse_kunstcollecties",
+      "updated": "2026-12",
+      "size": 17279,
+      "files": {
+        "csv": {
+          "name": "nl-kunstcollecties_NL.csv",
+          "size": 6596
+        },
+        "xlsx": {
+          "name": "nl-kunstcollecties_NL.xlsx",
+          "size": 11123
         }
       }
     },
