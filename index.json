@@ -1,8 +1,8 @@
 {
   "lang": "nl",
-  "generated": "2026-12-24T02:22:28.673Z",
-  "total_datasets": 651,
-  "total_records": 992310,
+  "generated": "2026-12-24T02:22:39.507Z",
+  "total_datasets": 652,
+  "total_records": 992475,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "finance",
@@ -4239,6 +4239,30 @@
         "xlsx": {
           "name": "nl-nationale-parken_NL.xlsx",
           "size": 7696
+        }
+      }
+    },
+    {
+      "id": "nl-natura-2000-gebieden",
+      "name": "Natura 2000-gebieden in Nederland",
+      "category": "environment",
+      "record_count": 165,
+      "columns": [
+        "nummer",
+        "gebied",
+        "provincies"
+      ],
+      "source": "https://nl.wikipedia.org/wiki/Lijst_van_Natura_2000-gebieden_in_Nederland",
+      "updated": "2026-12",
+      "size": 19571,
+      "files": {
+        "csv": {
+          "name": "nl-natura-2000-gebieden_NL.csv",
+          "size": 7076
+        },
+        "xlsx": {
+          "name": "nl-natura-2000-gebieden_NL.xlsx",
+          "size": 11779
         }
       }
     },
