@@ -1,8 +1,8 @@
 {
   "lang": "nl",
-  "generated": "2026-12-24T02:22:39.507Z",
-  "total_datasets": 652,
-  "total_records": 992475,
+  "generated": "2026-12-24T02:22:48.540Z",
+  "total_datasets": 653,
+  "total_records": 992548,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "politics",
@@ -8837,6 +8837,32 @@
         "xlsx": {
           "name": "nl-gouden-harp-winnaars_NL.xlsx",
           "size": 10646
+        }
+      }
+    },
+    {
+      "id": "nl-historische-orgels",
+      "name": "Historische orgels in Nederland",
+      "category": "music",
+      "record_count": 73,
+      "columns": [
+        "bouwjaar",
+        "plaats",
+        "orgel",
+        "bouwer",
+        "bijzonderheden"
+      ],
+      "source": "https://nl.wikipedia.org/wiki/Lijst_van_Nederlandse_orgels",
+      "updated": "2026-12",
+      "size": 22805,
+      "files": {
+        "csv": {
+          "name": "nl-historische-orgels_NL.csv",
+          "size": 13479
+        },
+        "xlsx": {
+          "name": "nl-historische-orgels_NL.xlsx",
+          "size": 13801
         }
       }
     },
