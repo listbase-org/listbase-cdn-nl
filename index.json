@@ -1,8 +1,8 @@
 {
   "lang": "nl",
-  "generated": "2026-12-25T02:12:03.775Z",
-  "total_datasets": 655,
-  "total_records": 995192,
+  "generated": "2026-12-25T02:12:12.182Z",
+  "total_datasets": 656,
+  "total_records": 996526,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "language",
@@ -7979,6 +7979,31 @@
         "xlsx": {
           "name": "nl-verdronken-dorpen-zeeland_NL.xlsx",
           "size": 11133
+        }
+      }
+    },
+    {
+      "id": "nl-verzetsbladen-tweede-wereldoorlog",
+      "name": "Nederlandse verzetsbladen uit de Tweede Wereldoorlog",
+      "category": "history",
+      "record_count": 1334,
+      "columns": [
+        "title",
+        "place_of_publication",
+        "de_winkel_number",
+        "notes"
+      ],
+      "source": "https://nl.wikipedia.org/wiki/Lijst_van_Nederlandse_verzetsbladen_uit_de_Tweede_Wereldoorlog",
+      "updated": "2026-12",
+      "size": 213804,
+      "files": {
+        "csv": {
+          "name": "nl-verzetsbladen-tweede-wereldoorlog_NL.csv",
+          "size": 75894
+        },
+        "xlsx": {
+          "name": "nl-verzetsbladen-tweede-wereldoorlog_NL.xlsx",
+          "size": 54349
         }
       }
     },
