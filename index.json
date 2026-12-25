@@ -1,8 +1,8 @@
 {
   "lang": "nl",
-  "generated": "2026-12-25T02:11:54.398Z",
-  "total_datasets": 654,
-  "total_records": 992802,
+  "generated": "2026-12-25T02:12:03.775Z",
+  "total_datasets": 655,
+  "total_records": 995192,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "society",
@@ -15685,6 +15685,29 @@
         "xlsx": {
           "name": "nl-tropische-dagen_NL.xlsx",
           "size": 18642
+        }
+      }
+    },
+    {
+      "id": "nl-vlinders-in-nederland",
+      "name": "Vlinders in Nederland",
+      "category": "science",
+      "record_count": 2390,
+      "columns": [
+        "scientific_name",
+        "dutch_name"
+      ],
+      "source": "https://nl.wikipedia.org/wiki/Lijst_van_vlinders_in_Nederland",
+      "updated": "2026-12",
+      "size": 243528,
+      "files": {
+        "csv": {
+          "name": "nl-vlinders-in-nederland_NL.csv",
+          "size": 101213
+        },
+        "xlsx": {
+          "name": "nl-vlinders-in-nederland_NL.xlsx",
+          "size": 67749
         }
       }
     },
