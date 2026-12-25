@@ -1,8 +1,8 @@
 {
   "lang": "nl",
-  "generated": "2026-12-24T02:22:48.540Z",
-  "total_datasets": 653,
-  "total_records": 992548,
+  "generated": "2026-12-25T02:11:54.398Z",
+  "total_datasets": 654,
+  "total_records": 992802,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "law",
@@ -8148,6 +8148,35 @@
         "xlsx": {
           "name": "nl-spreekwoorden_NL.xlsx",
           "size": 33441
+        }
+      }
+    },
+    {
+      "id": "nl-sterke-en-onregelmatige-werkwoorden",
+      "name": "Sterke en onregelmatige werkwoorden in het Nederlands",
+      "category": "language",
+      "record_count": 254,
+      "columns": [
+        "prefix",
+        "infinitive",
+        "weak_past",
+        "weak_past_participle",
+        "strong_past",
+        "strong_past_participle",
+        "verb_class",
+        "note"
+      ],
+      "source": "https://nl.wikipedia.org/wiki/Lijst_van_sterke_en_onregelmatige_werkwoorden_in_het_Nederlands",
+      "updated": "2026-12",
+      "size": 73369,
+      "files": {
+        "csv": {
+          "name": "nl-sterke-en-onregelmatige-werkwoorden_NL.csv",
+          "size": 22384
+        },
+        "xlsx": {
+          "name": "nl-sterke-en-onregelmatige-werkwoorden_NL.xlsx",
+          "size": 20475
         }
       }
     },
