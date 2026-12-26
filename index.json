@@ -1,8 +1,8 @@
 {
   "lang": "nl",
-  "generated": "2026-12-26T02:26:47.761Z",
-  "total_datasets": 658,
-  "total_records": 996551,
+  "generated": "2026-12-26T02:26:57.135Z",
+  "total_datasets": 659,
+  "total_records": 996567,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "reference",
@@ -9284,6 +9284,37 @@
         "xlsx": {
           "name": "nl-osm-office-government_NL.xlsx",
           "size": 33916
+        }
+      }
+    },
+    {
+      "id": "nl-politieke-partijen-nationaal-vertegenwoordigd",
+      "name": "Nederlandse politieke partijen met nationale vertegenwoordiging",
+      "category": "politics",
+      "record_count": 16,
+      "columns": [
+        "partij",
+        "afkorting",
+        "ideologie",
+        "richting",
+        "eu_partij",
+        "eu_fractie",
+        "partijleider",
+        "zetels_tweede_kamer",
+        "zetels_eerste_kamer",
+        "zetels_europees_parlement"
+      ],
+      "source": "https://nl.wikipedia.org/wiki/Lijst_van_politieke_partijen_in_Nederland",
+      "updated": "2026-12",
+      "size": 8249,
+      "files": {
+        "csv": {
+          "name": "nl-politieke-partijen-nationaal-vertegenwoordigd_NL.csv",
+          "size": 1829
+        },
+        "xlsx": {
+          "name": "nl-politieke-partijen-nationaal-vertegenwoordigd_NL.xlsx",
+          "size": 8235
         }
       }
     },
