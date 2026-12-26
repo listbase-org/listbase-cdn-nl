@@ -1,8 +1,8 @@
 {
   "lang": "nl",
-  "generated": "2026-12-25T02:12:12.182Z",
-  "total_datasets": 656,
-  "total_records": 996526,
+  "generated": "2026-12-26T02:26:33.272Z",
+  "total_datasets": 657,
+  "total_records": 996540,
   "categories": [
     {
       "id": "agriculture",
@@ -98,7 +98,7 @@
     },
     {
       "id": "units",
-      "dataset_count": 11
+      "dataset_count": 12
     }
   ],
   "datasets": [
@@ -19354,6 +19354,29 @@
         "xlsx": {
           "name": "nl-historische-maateenheden_NL.xlsx",
           "size": 9858
+        }
+      }
+    },
+    {
+      "id": "nl-lokale-ellen-lengtematen",
+      "name": "Lokale ellen in Nederland en België (lengtematen)",
+      "category": "units",
+      "record_count": 14,
+      "columns": [
+        "benaming",
+        "lengte"
+      ],
+      "source": "https://nl.wikipedia.org/wiki/El_%28lengtemaat%29",
+      "updated": "2026-12",
+      "size": 2647,
+      "files": {
+        "csv": {
+          "name": "nl-lokale-ellen-lengtematen_NL.csv",
+          "size": 473
+        },
+        "xlsx": {
+          "name": "nl-lokale-ellen-lengtematen_NL.xlsx",
+          "size": 7052
         }
       }
     },
