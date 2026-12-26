@@ -1,8 +1,8 @@
 {
   "lang": "nl",
-  "generated": "2026-12-26T02:26:33.272Z",
-  "total_datasets": 657,
-  "total_records": 996540,
+  "generated": "2026-12-26T02:26:47.761Z",
+  "total_datasets": 658,
+  "total_records": 996551,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "music",
@@ -8478,6 +8478,34 @@
         "xlsx": {
           "name": "nl-gedetineerden-naar-misdrijf-per-jaar_NL.xlsx",
           "size": 7912
+        }
+      }
+    },
+    {
+      "id": "nl-gerechtelijke-arrondissementen",
+      "name": "Gerechtelijke arrondissementen van Nederland",
+      "category": "law",
+      "record_count": 11,
+      "columns": [
+        "arrondissement",
+        "bevolking",
+        "oppervlakte_km2",
+        "bestuurszetel",
+        "zittingsplaatsen",
+        "aantal_rechters",
+        "inwoners_per_rechter"
+      ],
+      "source": "https://nl.wikipedia.org/wiki/Rechterlijke_indeling_van_Nederland",
+      "updated": "2026-12",
+      "size": 5083,
+      "files": {
+        "csv": {
+          "name": "nl-gerechtelijke-arrondissementen_NL.csv",
+          "size": 1007
+        },
+        "xlsx": {
+          "name": "nl-gerechtelijke-arrondissementen_NL.xlsx",
+          "size": 7694
         }
       }
     },
