@@ -1,8 +1,8 @@
 {
   "lang": "nl",
-  "generated": "2026-12-26T02:26:57.135Z",
-  "total_datasets": 659,
-  "total_records": 996567,
+  "generated": "2026-12-27T02:28:33.181Z",
+  "total_datasets": 660,
+  "total_records": 996629,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "tech",
@@ -16627,6 +16627,39 @@
         "xlsx": {
           "name": "nl-eredivisie-wedstrijden_NL.xlsx",
           "size": 146921
+        }
+      }
+    },
+    {
+      "id": "nl-langebaanschaatsbanen",
+      "name": "Langebaanschaatsbanen in Nederland",
+      "category": "sports",
+      "record_count": 62,
+      "columns": [
+        "province",
+        "place",
+        "rink",
+        "elevation_nap",
+        "opened",
+        "closed",
+        "ice_type",
+        "rink_type",
+        "length",
+        "status",
+        "successor",
+        "list_section"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 24684,
+      "files": {
+        "csv": {
+          "name": "nl-langebaanschaatsbanen_NL.csv",
+          "size": 8025
+        },
+        "xlsx": {
+          "name": "nl-langebaanschaatsbanen_NL.xlsx",
+          "size": 10906
         }
       }
     },
