@@ -1,8 +1,8 @@
 {
   "lang": "nl",
-  "generated": "2026-12-27T02:28:33.181Z",
-  "total_datasets": 660,
-  "total_records": 996629,
+  "generated": "2026-12-27T02:28:42.765Z",
+  "total_datasets": 661,
+  "total_records": 996704,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "history",
@@ -7573,6 +7573,35 @@
         "xlsx": {
           "name": "nl-tandartsen_NL.xlsx",
           "size": 63719
+        }
+      }
+    },
+    {
+      "id": "nl-voormalige-tuberculose-sanatoria",
+      "name": "Voormalige tuberculose-sanatoria in Nederland",
+      "category": "health",
+      "record_count": 75,
+      "columns": [
+        "name",
+        "location",
+        "start",
+        "end",
+        "target_group",
+        "architect",
+        "current_situation",
+        "facility_type"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 27421,
+      "files": {
+        "csv": {
+          "name": "nl-voormalige-tuberculose-sanatoria_NL.csv",
+          "size": 12789
+        },
+        "xlsx": {
+          "name": "nl-voormalige-tuberculose-sanatoria_NL.xlsx",
+          "size": 13291
         }
       }
     },
