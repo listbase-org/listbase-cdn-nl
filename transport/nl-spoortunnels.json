@@ -1,0 +1,241 @@
+{
+  "id": "nl-spoortunnels",
+  "name": "Spoortunnels in Nederland",
+  "title": "Spoortunnels in Nederland",
+  "description": "Lijst van spoortunnels in Nederland met lengte, kosten, locatie, wat de tunnel onderdoorgaat en jaar van openstelling.",
+  "category": "transport",
+  "source": "https://nl.wikipedia.org/wiki/Lijst_van_spoortunnels_in_Nederland",
+  "source_url": "https://nl.wikipedia.org/wiki/Lijst_van_spoortunnels_in_Nederland",
+  "updated": "2026-12",
+  "record_count": 20,
+  "columns": [
+    {
+      "key": "tunnel",
+      "label": "Tunnel",
+      "type": "string"
+    },
+    {
+      "key": "length_m",
+      "label": "Length M",
+      "type": "number"
+    },
+    {
+      "key": "cost_eur",
+      "label": "Cost Eur",
+      "type": "string"
+    },
+    {
+      "key": "cost_per_m_eur",
+      "label": "Cost Per M Eur",
+      "type": "number"
+    },
+    {
+      "key": "location",
+      "label": "Location",
+      "type": "string"
+    },
+    {
+      "key": "passes_under",
+      "label": "Passes Under",
+      "type": "string"
+    },
+    {
+      "key": "opened",
+      "label": "Opened",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "tunnel": "Almelo Verdiept",
+      "length_m": "1.000",
+      "cost_eur": "34 miljoen",
+      "cost_per_m_eur": "34.000",
+      "location": "Almelo",
+      "passes_under": "Wierdensestraat, Almelose Aa , Nieuwstraat en Schoolstraat",
+      "opened": "2009"
+    },
+    {
+      "tunnel": "Groene Harttunnel",
+      "length_m": "7.160",
+      "cost_eur": "427 miljoen",
+      "cost_per_m_eur": "59.637",
+      "location": "Leiderdorp / Hazerswoude",
+      "passes_under": "Groene Hart",
+      "opened": "2005"
+    },
+    {
+      "tunnel": "Botlekspoortunnel",
+      "length_m": "1.835",
+      "cost_eur": "135 miljoen",
+      "cost_per_m_eur": "73.444",
+      "location": "Botlek , Rotterdam",
+      "passes_under": "Oude Maas",
+      "opened": "2006"
+    },
+    {
+      "tunnel": "Drontermeertunnel",
+      "length_m": "800",
+      "cost_eur": "50 miljoen",
+      "cost_per_m_eur": "62.500",
+      "location": "Roggebotsluis / Kampen",
+      "passes_under": "Drontermeer",
+      "opened": "2012"
+    },
+    {
+      "tunnel": "Hemtunnel",
+      "length_m": "1.550",
+      "cost_eur": "241 miljoen",
+      "cost_per_m_eur": "155.484",
+      "location": "Zaanstad",
+      "passes_under": "Noordzeekanaal",
+      "opened": "1983"
+    },
+    {
+      "tunnel": "Kap van Barendrecht",
+      "length_m": "1.500",
+      "cost_eur": "100 miljoen",
+      "cost_per_m_eur": "66.667",
+      "location": "Barendrecht",
+      "passes_under": "Barendrecht",
+      "opened": "2007"
+    },
+    {
+      "tunnel": "Salland-Twentetunnel",
+      "length_m": "493",
+      "cost_eur": "330 miljoen",
+      "cost_per_m_eur": "669.371",
+      "location": "Nijverdal",
+      "passes_under": ", Tuinen van Nijverdal en G. van der Muelenweg",
+      "opened": "2013"
+    },
+    {
+      "tunnel": "Schipholspoortunnel",
+      "length_m": "5.140",
+      "cost_eur": "311 miljoen",
+      "cost_per_m_eur": "60.506",
+      "location": "Haarlemmermeer",
+      "passes_under": ", Luchthaven Schiphol en Buitenveldertbaan",
+      "opened": "1981"
+    },
+    {
+      "tunnel": "Sophiaspoortunnel",
+      "length_m": "4.240",
+      "cost_eur": "298 miljoen",
+      "cost_per_m_eur": "70.283",
+      "location": "Papendrecht",
+      "passes_under": "rivierarm Rietbaan , Natuureiland Sophiapolder en rivier Noord",
+      "opened": "2007"
+    },
+    {
+      "tunnel": "Spoortunnel Best",
+      "length_m": "935",
+      "cost_eur": "364 miljoen",
+      "cost_per_m_eur": "389.304",
+      "location": "Best",
+      "passes_under": "Best",
+      "opened": "2002"
+    },
+    {
+      "tunnel": "Spoortunnel Giessen",
+      "length_m": "500",
+      "cost_eur": "?",
+      "cost_per_m_eur": "?",
+      "location": "Giessen-Oudekerk",
+      "passes_under": "rivier Giessen",
+      "opened": "2007"
+    },
+    {
+      "tunnel": "Spoortunnel Pannerdensch Kanaal",
+      "length_m": "1.615",
+      "cost_eur": "125 miljoen",
+      "cost_per_m_eur": "77.399",
+      "location": "Groessen",
+      "passes_under": "Pannerdensch Kanaal",
+      "opened": "2004"
+    },
+    {
+      "tunnel": "Spoortunnel Rijswijk",
+      "length_m": "550",
+      "cost_eur": "?",
+      "cost_per_m_eur": "?",
+      "location": "Rijswijk",
+      "passes_under": "Rijswijk",
+      "opened": "1996"
+    },
+    {
+      "tunnel": "Spoortunnel Zevenaar",
+      "length_m": "1.500",
+      "cost_eur": "?",
+      "cost_per_m_eur": "?",
+      "location": "Zevenaar",
+      "passes_under": "Zevenaar",
+      "opened": "2007"
+    },
+    {
+      "tunnel": "Tunnel Dordtsche Kil",
+      "length_m": "1.488",
+      "cost_eur": "?",
+      "cost_per_m_eur": "?",
+      "location": "Dordrecht",
+      "passes_under": ", Dordtsche Kil",
+      "opened": "2004"
+    },
+    {
+      "tunnel": "Tunnel Oude Maas",
+      "length_m": "1.050",
+      "cost_eur": "?",
+      "cost_per_m_eur": "?",
+      "location": "Zwijndrecht",
+      "passes_under": "Oude Maas",
+      "opened": "2005"
+    },
+    {
+      "tunnel": "Tunnel Rotterdam Noordrand",
+      "length_m": "2.063",
+      "cost_eur": "?",
+      "cost_per_m_eur": "?",
+      "location": "Rotterdam",
+      "passes_under": "Zestienhoven",
+      "opened": "2006"
+    },
+    {
+      "tunnel": "Velserspoortunnel",
+      "length_m": "2.076",
+      "cost_eur": "?",
+      "cost_per_m_eur": "?",
+      "location": "Velsen",
+      "passes_under": "Noordzeekanaal",
+      "opened": "1957"
+    },
+    {
+      "tunnel": "Willem van Oranjetunnel",
+      "length_m": "2.300",
+      "cost_eur": "?",
+      "cost_per_m_eur": "?",
+      "location": "Delft",
+      "passes_under": "Delft",
+      "opened": "2015, 2017"
+    },
+    {
+      "tunnel": "Willemsspoortunnel",
+      "length_m": "2.608",
+      "cost_eur": "408 miljoen",
+      "cost_per_m_eur": "156.442",
+      "location": "Rotterdam",
+      "passes_under": "Koningshaven , Noordereiland en Nieuwe Maas",
+      "opened": "1996"
+    }
+  ],
+  "meta": {
+    "title": "Spoortunnels in Nederland - Free Download",
+    "description": "Lijst van spoortunnels in Nederland met lengte, kosten, locatie, wat de tunnel onderdoorgaat en jaar van openstelling. Contains 20 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Spoortunnels in Nederland | ListBase",
+    "seo_description": "Download Spoortunnels in Nederland — 20 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 20 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://nl.wikipedia.org/wiki/Lijst_van_spoortunnels_in_Nederland"
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 {
   "lang": "nl",
-  "generated": "2026-12-28T02:23:13.748Z",
-  "total_datasets": 663,
-  "total_records": 996844,
+  "generated": "2026-12-28T02:23:25.315Z",
+  "total_datasets": 664,
+  "total_records": 996864,
   "categories": [
     {
       "id": "agriculture",
@@ -94,7 +94,7 @@
     },
     {
       "id": "transport",
-      "dataset_count": 37
+      "dataset_count": 38
     },
     {
       "id": "units",
@@ -19088,6 +19088,34 @@
         "xlsx": {
           "name": "nl-radionavigatiehulpmiddelen_NL.xlsx",
           "size": 12254
+        }
+      }
+    },
+    {
+      "id": "nl-spoortunnels",
+      "name": "Spoortunnels in Nederland",
+      "category": "transport",
+      "record_count": 20,
+      "columns": [
+        "tunnel",
+        "length_m",
+        "cost_eur",
+        "cost_per_m_eur",
+        "location",
+        "passes_under",
+        "opened"
+      ],
+      "source": "https://nl.wikipedia.org/wiki/Lijst_van_spoortunnels_in_Nederland",
+      "updated": "2026-12",
+      "size": 6670,
+      "files": {
+        "csv": {
+          "name": "nl-spoortunnels_NL.csv",
+          "size": 1910
+        },
+        "xlsx": {
+          "name": "nl-spoortunnels_NL.xlsx",
+          "size": 8199
         }
       }
     },
