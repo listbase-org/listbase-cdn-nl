@@ -1,8 +1,8 @@
 {
   "lang": "nl",
-  "generated": "2026-12-28T02:23:25.315Z",
-  "total_datasets": 664,
-  "total_records": 996864,
+  "generated": "2026-12-28T02:23:33.880Z",
+  "total_datasets": 665,
+  "total_records": 996954,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "language",
@@ -7871,6 +7871,34 @@
         "xlsx": {
           "name": "nl-koningen-der-nederlanden_NL.xlsx",
           "size": 7259
+        }
+      }
+    },
+    {
+      "id": "nl-marine-scheepsklassen",
+      "name": "Scheepsklassen van de Nederlandse marine",
+      "category": "history",
+      "record_count": 90,
+      "columns": [
+        "class",
+        "ships",
+        "type",
+        "displacement",
+        "first_keel_laid",
+        "service_period",
+        "era"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 23173,
+      "files": {
+        "csv": {
+          "name": "nl-marine-scheepsklassen_NL.csv",
+          "size": 8219
+        },
+        "xlsx": {
+          "name": "nl-marine-scheepsklassen_NL.xlsx",
+          "size": 11694
         }
       }
     },
