@@ -1,8 +1,8 @@
 {
   "lang": "nl",
-  "generated": "2026-12-27T02:28:51.092Z",
-  "total_datasets": 662,
-  "total_records": 996806,
+  "generated": "2026-12-28T02:23:13.748Z",
+  "total_datasets": 663,
+  "total_records": 996844,
   "categories": [
     {
       "id": "agriculture",
@@ -30,7 +30,7 @@
     },
     {
       "id": "finance",
-      "dataset_count": 37
+      "dataset_count": 38
     },
     {
       "id": "food",
@@ -4938,6 +4938,31 @@
         "xlsx": {
           "name": "nl-ministers-van-financien_NL.xlsx",
           "size": 10525
+        }
+      }
+    },
+    {
+      "id": "nl-muntmeestertekens",
+      "name": "Nederlandse muntmeestertekens",
+      "category": "finance",
+      "record_count": 38,
+      "columns": [
+        "mark",
+        "mint_master",
+        "years",
+        "note"
+      ],
+      "source": "https://nl.wikipedia.org/wiki/Lijst_van_Nederlandse_muntmeestertekens",
+      "updated": "2026-12",
+      "size": 7772,
+      "files": {
+        "csv": {
+          "name": "nl-muntmeestertekens_NL.csv",
+          "size": 3188
+        },
+        "xlsx": {
+          "name": "nl-muntmeestertekens_NL.xlsx",
+          "size": 8577
         }
       }
     },
