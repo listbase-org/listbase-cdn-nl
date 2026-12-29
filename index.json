@@ -1,12 +1,12 @@
 {
   "lang": "nl",
-  "generated": "2026-12-29T02:38:21.663Z",
-  "total_datasets": 666,
-  "total_records": 996968,
+  "generated": "2026-12-29T02:38:34.030Z",
+  "total_datasets": 667,
+  "total_records": 997004,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "culture",
@@ -469,6 +469,32 @@
         "xlsx": {
           "name": "nl-suikerfabrieken_NL.xlsx",
           "size": 9461
+        }
+      }
+    },
+    {
+      "id": "nl-wijngaarden",
+      "name": "Wijngaarden in Nederland",
+      "category": "agriculture",
+      "record_count": 36,
+      "columns": [
+        "name",
+        "location",
+        "area_hectares",
+        "grape_varieties",
+        "protected_origin_area"
+      ],
+      "source": "https://nl.wikipedia.org/wiki/Wijnbouw_in_Nederland",
+      "updated": "2026-12",
+      "size": 11192,
+      "files": {
+        "csv": {
+          "name": "nl-wijngaarden_NL.csv",
+          "size": 5037
+        },
+        "xlsx": {
+          "name": "nl-wijngaarden_NL.xlsx",
+          "size": 9178
         }
       }
     },
