@@ -1,8 +1,8 @@
 {
   "lang": "nl",
-  "generated": "2026-12-28T02:23:33.880Z",
-  "total_datasets": 665,
-  "total_records": 996954,
+  "generated": "2026-12-29T02:38:21.663Z",
+  "total_datasets": 666,
+  "total_records": 996968,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "tech",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "time",
@@ -16898,6 +16898,32 @@
         "xlsx": {
           "name": "nl-computerspellen-ontwikkeld-in-nederland_NL.xlsx",
           "size": 16361
+        }
+      }
+    },
+    {
+      "id": "nl-deltawerken",
+      "name": "Deltawerken in Nederland",
+      "category": "tech",
+      "record_count": 14,
+      "columns": [
+        "project",
+        "construction_period",
+        "function",
+        "waterway",
+        "location"
+      ],
+      "source": "https://nl.wikipedia.org/wiki/Deltawerken",
+      "updated": "2026-12",
+      "size": 4830,
+      "files": {
+        "csv": {
+          "name": "nl-deltawerken_NL.csv",
+          "size": 1681
+        },
+        "xlsx": {
+          "name": "nl-deltawerken_NL.xlsx",
+          "size": 7640
         }
       }
     },
