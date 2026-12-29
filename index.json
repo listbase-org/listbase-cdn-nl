@@ -1,8 +1,8 @@
 {
   "lang": "nl",
-  "generated": "2026-12-29T02:38:34.030Z",
-  "total_datasets": 667,
-  "total_records": 997004,
+  "generated": "2026-12-29T02:38:46.000Z",
+  "total_datasets": 668,
+  "total_records": 997106,
   "categories": [
     {
       "id": "agriculture",
@@ -10,7 +10,7 @@
     },
     {
       "id": "culture",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "economy",
@@ -568,6 +568,32 @@
         "xlsx": {
           "name": "nl-bioscopen_NL.xlsx",
           "size": 13291
+        }
+      }
+    },
+    {
+      "id": "nl-boekenweekgeschenken",
+      "name": "Nederlandse boekenweekgeschenken",
+      "category": "culture",
+      "record_count": 102,
+      "columns": [
+        "year",
+        "author",
+        "title",
+        "description",
+        "theme_and_notes"
+      ],
+      "source": "https://nl.wikipedia.org/wiki/Boekenweekgeschenk",
+      "updated": "2026-12",
+      "size": 26248,
+      "files": {
+        "csv": {
+          "name": "nl-boekenweekgeschenken_NL.csv",
+          "size": 13683
+        },
+        "xlsx": {
+          "name": "nl-boekenweekgeschenken_NL.xlsx",
+          "size": 15321
         }
       }
     },
