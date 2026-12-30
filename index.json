@@ -1,8 +1,8 @@
 {
   "lang": "nl",
-  "generated": "2026-12-29T02:38:46.000Z",
-  "total_datasets": 668,
-  "total_records": 997106,
+  "generated": "2026-12-30T02:22:52.971Z",
+  "total_datasets": 669,
+  "total_records": 997135,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "history",
@@ -7568,6 +7568,29 @@
         "xlsx": {
           "name": "nl-ministers-van-volksgezondheid_NL.xlsx",
           "size": 8345
+        }
+      }
+    },
+    {
+      "id": "nl-nederlandse-patientenorganisaties",
+      "name": "Nederlandse patiëntenorganisaties en gezondheidsorganisaties",
+      "category": "health",
+      "record_count": 29,
+      "columns": [
+        "name",
+        "description"
+      ],
+      "source": "https://nl.wikipedia.org/wiki/Categorie%3ANederlandse_pati%C3%ABntenorganisatie",
+      "updated": "2026-12",
+      "size": 8935,
+      "files": {
+        "csv": {
+          "name": "nl-nederlandse-patientenorganisaties_NL.csv",
+          "size": 5966
+        },
+        "xlsx": {
+          "name": "nl-nederlandse-patientenorganisaties_NL.xlsx",
+          "size": 9029
         }
       }
     },
