@@ -1,8 +1,8 @@
 {
   "lang": "nl",
-  "generated": "2026-12-30T02:23:04.747Z",
-  "total_datasets": 670,
-  "total_records": 997160,
+  "generated": "2026-12-30T02:23:16.507Z",
+  "total_datasets": 671,
+  "total_records": 997269,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "music",
@@ -8720,6 +8720,29 @@
         "xlsx": {
           "name": "nl-halt-jongeren-per-delictgroep-per-jaar_NL.xlsx",
           "size": 7647
+        }
+      }
+    },
+    {
+      "id": "nl-historische-wetten-nederland",
+      "name": "Historische wetten in Nederland",
+      "category": "law",
+      "record_count": 109,
+      "columns": [
+        "name",
+        "description"
+      ],
+      "source": "https://nl.wikipedia.org/wiki/Categorie%3AHistorische_wet_in_Nederland",
+      "updated": "2026-12",
+      "size": 28293,
+      "files": {
+        "csv": {
+          "name": "nl-historische-wetten-nederland_NL.csv",
+          "size": 21613
+        },
+        "xlsx": {
+          "name": "nl-historische-wetten-nederland_NL.xlsx",
+          "size": 15680
         }
       }
     },
