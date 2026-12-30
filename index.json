@@ -1,8 +1,8 @@
 {
   "lang": "nl",
-  "generated": "2026-12-30T02:22:52.971Z",
-  "total_datasets": 669,
-  "total_records": 997135,
+  "generated": "2026-12-30T02:23:04.747Z",
+  "total_datasets": 670,
+  "total_records": 997160,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "society",
@@ -16000,6 +16000,29 @@
         "xlsx": {
           "name": "nl-warmste-en-koudste-temperatuur-per-jaar_NL.xlsx",
           "size": 8650
+        }
+      }
+    },
+    {
+      "id": "nl-wetenschappelijke-genootschappen-nederland",
+      "name": "Wetenschappelijke genootschappen in Nederland",
+      "category": "science",
+      "record_count": 25,
+      "columns": [
+        "name",
+        "description"
+      ],
+      "source": "https://nl.wikipedia.org/wiki/Categorie%3AWetenschappelijk_genootschap_in_Nederland",
+      "updated": "2026-12",
+      "size": 8768,
+      "files": {
+        "csv": {
+          "name": "nl-wetenschappelijke-genootschappen-nederland_NL.csv",
+          "size": 6071
+        },
+        "xlsx": {
+          "name": "nl-wetenschappelijke-genootschappen-nederland_NL.xlsx",
+          "size": 9055
         }
       }
     },
