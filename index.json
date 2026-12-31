@@ -1,8 +1,8 @@
 {
   "lang": "nl",
-  "generated": "2026-12-30T02:23:16.507Z",
-  "total_datasets": 671,
-  "total_records": 997269,
+  "generated": "2026-12-31T02:22:47.630Z",
+  "total_datasets": 672,
+  "total_records": 997280,
   "categories": [
     {
       "id": "agriculture",
@@ -98,7 +98,7 @@
     },
     {
       "id": "units",
-      "dataset_count": 12
+      "dataset_count": 13
     }
   ],
   "datasets": [
@@ -19700,6 +19700,29 @@
         "xlsx": {
           "name": "nl-confectiematen-lichaamsmaten_NL.xlsx",
           "size": 7491
+        }
+      }
+    },
+    {
+      "id": "nl-energielabels-woningen",
+      "name": "Energielabels voor woningen in Nederland",
+      "category": "units",
+      "record_count": 11,
+      "columns": [
+        "energy_label",
+        "primary_fossil_energy_kwh_per_m2_year"
+      ],
+      "source": "https://nl.wikipedia.org/wiki/Energielabel#Nederland",
+      "updated": "2026-12",
+      "size": 2697,
+      "files": {
+        "csv": {
+          "name": "nl-energielabels-woningen_NL.csv",
+          "size": 292
+        },
+        "xlsx": {
+          "name": "nl-energielabels-woningen_NL.xlsx",
+          "size": 6909
         }
       }
     },
