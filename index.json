@@ -1,8 +1,8 @@
 {
   "lang": "nl",
-  "generated": "2026-12-31T02:22:47.630Z",
-  "total_datasets": 672,
-  "total_records": 997280,
+  "generated": "2026-12-31T02:22:59.374Z",
+  "total_datasets": 673,
+  "total_records": 997314,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "law",
@@ -8306,6 +8306,31 @@
         "xlsx": {
           "name": "nl-nederlandse-dialecten-indeling_NL.xlsx",
           "size": 9054
+        }
+      }
+    },
+    {
+      "id": "nl-spellingregels-van-schraven",
+      "name": "Nederlandse spellingregels van Schraven",
+      "category": "language",
+      "record_count": 34,
+      "columns": [
+        "number",
+        "rule",
+        "description",
+        "examples"
+      ],
+      "source": "https://nl.wikipedia.org/wiki/Nederlandse_spelling",
+      "updated": "2026-12",
+      "size": 8762,
+      "files": {
+        "csv": {
+          "name": "nl-spellingregels-van-schraven_NL.csv",
+          "size": 4397
+        },
+        "xlsx": {
+          "name": "nl-spellingregels-van-schraven_NL.xlsx",
+          "size": 9265
         }
       }
     },
