@@ -1,8 +1,8 @@
 {
   "lang": "nl",
-  "generated": "2026-12-31T02:22:59.374Z",
-  "total_datasets": 673,
-  "total_records": 997314,
+  "generated": "2026-12-31T02:23:10.290Z",
+  "total_datasets": 674,
+  "total_records": 997344,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "tech",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "time",
@@ -17190,6 +17190,29 @@
         "xlsx": {
           "name": "nl-internetgebruik-naar-persoonskenmerken-2026_NL.xlsx",
           "size": 7693
+        }
+      }
+    },
+    {
+      "id": "nl-nederlandse-softwarebedrijven",
+      "name": "Nederlandse softwarebedrijven",
+      "category": "tech",
+      "record_count": 30,
+      "columns": [
+        "name",
+        "description"
+      ],
+      "source": "https://nl.wikipedia.org/wiki/Categorie%3ANederlands_softwarebedrijf",
+      "updated": "2026-12",
+      "size": 5233,
+      "files": {
+        "csv": {
+          "name": "nl-nederlandse-softwarebedrijven_NL.csv",
+          "size": 2458
+        },
+        "xlsx": {
+          "name": "nl-nederlandse-softwarebedrijven_NL.xlsx",
+          "size": 8148
         }
       }
     },
