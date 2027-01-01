@@ -1,8 +1,8 @@
 {
   "lang": "nl",
-  "generated": "2027-01-01T02:23:16.568Z",
-  "total_datasets": 675,
-  "total_records": 997416,
+  "generated": "2027-01-01T02:23:26.246Z",
+  "total_datasets": 676,
+  "total_records": 997436,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "tech",
@@ -16566,6 +16566,40 @@
         "xlsx": {
           "name": "nl-betaaldvoetbalclubs_NL.xlsx",
           "size": 12254
+        }
+      }
+    },
+    {
+      "id": "nl-elfstedentocht-edities-winnaars",
+      "name": "Edities en winnaars van de Elfstedentocht",
+      "category": "sports",
+      "record_count": 20,
+      "columns": [
+        "edition",
+        "date",
+        "year",
+        "weather",
+        "starters",
+        "finish",
+        "winners_men",
+        "mens_winner_residence",
+        "mens_winning_time",
+        "distance_km",
+        "womens_winner",
+        "womens_winner_residence",
+        "womens_winning_time"
+      ],
+      "source": "https://nl.wikipedia.org/wiki/Elfstedentocht",
+      "updated": "2027-01",
+      "size": 11080,
+      "files": {
+        "csv": {
+          "name": "nl-elfstedentocht-edities-winnaars_NL.csv",
+          "size": 2549
+        },
+        "xlsx": {
+          "name": "nl-elfstedentocht-edities-winnaars_NL.xlsx",
+          "size": 8719
         }
       }
     },
