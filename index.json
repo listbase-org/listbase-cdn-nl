@@ -1,8 +1,8 @@
 {
   "lang": "nl",
-  "generated": "2026-12-31T02:23:10.290Z",
-  "total_datasets": 674,
-  "total_records": 997344,
+  "generated": "2027-01-01T02:23:16.568Z",
+  "total_datasets": 675,
+  "total_records": 997416,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "reference",
@@ -9486,6 +9486,36 @@
         "xlsx": {
           "name": "nl-ministeries_NL.xlsx",
           "size": 10190
+        }
+      }
+    },
+    {
+      "id": "nl-nederlandse-kabinetten-sinds-1848",
+      "name": "Nederlandse kabinetten sinds 1848",
+      "category": "politics",
+      "record_count": 72,
+      "columns": [
+        "cabinet",
+        "prime_minister",
+        "parties",
+        "seat_distribution",
+        "elections",
+        "took_office",
+        "caretaker_since",
+        "resigned",
+        "days"
+      ],
+      "source": "https://nl.wikipedia.org/wiki/Lijst_van_Nederlandse_kabinetten",
+      "updated": "2027-01",
+      "size": 25278,
+      "files": {
+        "csv": {
+          "name": "nl-nederlandse-kabinetten-sinds-1848_NL.csv",
+          "size": 8687
+        },
+        "xlsx": {
+          "name": "nl-nederlandse-kabinetten-sinds-1848_NL.xlsx",
+          "size": 11712
         }
       }
     },
