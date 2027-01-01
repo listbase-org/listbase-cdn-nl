@@ -1,8 +1,8 @@
 {
   "lang": "nl",
-  "generated": "2027-01-01T02:23:26.246Z",
-  "total_datasets": 676,
-  "total_records": 997436,
+  "generated": "2027-01-01T02:23:35.393Z",
+  "total_datasets": 677,
+  "total_records": 997477,
   "categories": [
     {
       "id": "agriculture",
@@ -22,7 +22,7 @@
     },
     {
       "id": "entertainment",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "environment",
@@ -4038,6 +4038,32 @@
         "xlsx": {
           "name": "nl-producties-stage-entertainment_NL.xlsx",
           "size": 12009
+        }
+      }
+    },
+    {
+      "id": "nl-qmusic-nederland-geluidsquiz",
+      "name": "Qmusic Nederland – oplossingen en bedragen van de geluidsquiz",
+      "category": "entertainment",
+      "record_count": 41,
+      "columns": [
+        "round",
+        "year",
+        "edition",
+        "solution",
+        "amount_eur"
+      ],
+      "source": "https://nl.wikipedia.org/wiki/Qmusic_(Nederland)",
+      "updated": "2027-01",
+      "size": 9218,
+      "files": {
+        "csv": {
+          "name": "nl-qmusic-nederland-geluidsquiz_NL.csv",
+          "size": 3352
+        },
+        "xlsx": {
+          "name": "nl-qmusic-nederland-geluidsquiz_NL.xlsx",
+          "size": 8958
         }
       }
     },
