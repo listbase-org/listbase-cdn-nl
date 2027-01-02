@@ -1,8 +1,8 @@
 {
   "lang": "nl",
-  "generated": "2027-01-02T02:26:15.696Z",
-  "total_datasets": 679,
-  "total_records": 997553,
+  "generated": "2027-01-02T02:26:26.753Z",
+  "total_datasets": 680,
+  "total_records": 997568,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "education",
@@ -1595,6 +1595,35 @@
         "xlsx": {
           "name": "nl-consumentenvertrouwen-per-maand_NL.xlsx",
           "size": 31256
+        }
+      }
+    },
+    {
+      "id": "nl-haven-rotterdam-goederenoverslag",
+      "name": "Goederenoverslag in de haven van Rotterdam (1990–2023)",
+      "category": "economy",
+      "record_count": 15,
+      "columns": [
+        "year",
+        "incoming_million_tonnes",
+        "outgoing_million_tonnes",
+        "total_million_tonnes",
+        "bulk_million_tonnes",
+        "general_cargo_million_tonnes",
+        "seagoing_vessels",
+        "containers_thousand_teu"
+      ],
+      "source": "https://nl.wikipedia.org/wiki/Haven_van_Rotterdam",
+      "updated": "2027-01",
+      "size": 7034,
+      "files": {
+        "csv": {
+          "name": "nl-haven-rotterdam-goederenoverslag_NL.csv",
+          "size": 1126
+        },
+        "xlsx": {
+          "name": "nl-haven-rotterdam-goederenoverslag_NL.xlsx",
+          "size": 7823
         }
       }
     },
