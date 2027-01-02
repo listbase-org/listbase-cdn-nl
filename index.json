@@ -1,8 +1,8 @@
 {
   "lang": "nl",
-  "generated": "2027-01-02T02:26:03.530Z",
-  "total_datasets": 678,
-  "total_records": 997484,
+  "generated": "2027-01-02T02:26:15.696Z",
+  "total_datasets": 679,
+  "total_records": 997553,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "finance",
@@ -4497,6 +4497,31 @@
         "xlsx": {
           "name": "nl-osm-natural-wood_NL.xlsx",
           "size": 13475
+        }
+      }
+    },
+    {
+      "id": "nl-vlaamse-rode-lijst-zoogdieren",
+      "name": "Vlaamse Rode Lijst van zoogdieren (1994 en 2014)",
+      "category": "environment",
+      "record_count": 69,
+      "columns": [
+        "name",
+        "scientific_name",
+        "status_1994",
+        "status_2014"
+      ],
+      "source": "https://nl.wikipedia.org/wiki/Vlaamse_Rode_Lijst_%28zoogdieren%29",
+      "updated": "2027-01",
+      "size": 13901,
+      "files": {
+        "csv": {
+          "name": "nl-vlaamse-rode-lijst-zoogdieren_NL.csv",
+          "size": 5608
+        },
+        "xlsx": {
+          "name": "nl-vlaamse-rode-lijst-zoogdieren_NL.xlsx",
+          "size": 9300
         }
       }
     },
